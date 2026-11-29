@@ -1,0 +1,2124 @@
+{
+  "rows": [
+    {
+      "date": "2026-11-30",
+      "time": "00:15",
+      "coal": 15808,
+      "price": 377.98,
+      "coalModels": {
+        "Linear": 16707,
+        "RandomForest": 15653,
+        "Bagging": 16305,
+        "CatBoost": 15996,
+        "LightGBM": 15050,
+        "XGBoost": 15107
+      },
+      "priceModels": {
+        "Linear": 402.01,
+        "RandomForest": 365.76,
+        "Bagging": 383.07,
+        "CatBoost": 375.28,
+        "LightGBM": 368.46,
+        "XGBoost": 373.99
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "00:30",
+      "coal": 16119,
+      "price": 385.66,
+      "coalModels": {
+        "Linear": 16548,
+        "RandomForest": 16139,
+        "Bagging": 17055,
+        "CatBoost": 15997,
+        "LightGBM": 15459,
+        "XGBoost": 15484
+      },
+      "priceModels": {
+        "Linear": 400.49,
+        "RandomForest": 377.16,
+        "Bagging": 393.6,
+        "CatBoost": 381.39,
+        "LightGBM": 380.69,
+        "XGBoost": 381.41
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "00:45",
+      "coal": 16240,
+      "price": 387.66,
+      "coalModels": {
+        "Linear": 16406,
+        "RandomForest": 16344,
+        "Bagging": 17242,
+        "CatBoost": 16094,
+        "LightGBM": 15619,
+        "XGBoost": 15710
+      },
+      "priceModels": {
+        "Linear": 400.67,
+        "RandomForest": 379.1,
+        "Bagging": 401.57,
+        "CatBoost": 382.96,
+        "LightGBM": 380.11,
+        "XGBoost": 382.46
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "01:00",
+      "coal": 16011,
+      "price": 390.84,
+      "coalModels": {
+        "Linear": 16282,
+        "RandomForest": 16435,
+        "Bagging": 16857,
+        "CatBoost": 15954,
+        "LightGBM": 15352,
+        "XGBoost": 15167
+      },
+      "priceModels": {
+        "Linear": 403.02,
+        "RandomForest": 390.03,
+        "Bagging": 404.61,
+        "CatBoost": 383.68,
+        "LightGBM": 382.61,
+        "XGBoost": 381.97
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "01:15",
+      "coal": 16068,
+      "price": 387.68,
+      "coalModels": {
+        "Linear": 16320,
+        "RandomForest": 16553,
+        "Bagging": 16837,
+        "CatBoost": 15952,
+        "LightGBM": 15457,
+        "XGBoost": 15267
+      },
+      "priceModels": {
+        "Linear": 398.57,
+        "RandomForest": 389.65,
+        "Bagging": 402.57,
+        "CatBoost": 381.71,
+        "LightGBM": 375.4,
+        "XGBoost": 378.83
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "01:30",
+      "coal": 15755,
+      "price": 380.38,
+      "coalModels": {
+        "Linear": 16229,
+        "RandomForest": 15906,
+        "Bagging": 16731,
+        "CatBoost": 15554,
+        "LightGBM": 15184,
+        "XGBoost": 14881
+      },
+      "priceModels": {
+        "Linear": 393.78,
+        "RandomForest": 381.62,
+        "Bagging": 394.53,
+        "CatBoost": 376.56,
+        "LightGBM": 364.64,
+        "XGBoost": 371.7
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "01:45",
+      "coal": 15439,
+      "price": 373.41,
+      "coalModels": {
+        "Linear": 16155,
+        "RandomForest": 15316,
+        "Bagging": 16152,
+        "CatBoost": 15413,
+        "LightGBM": 14973,
+        "XGBoost": 14584
+      },
+      "priceModels": {
+        "Linear": 391.99,
+        "RandomForest": 373.49,
+        "Bagging": 373.07,
+        "CatBoost": 374.19,
+        "LightGBM": 361.11,
+        "XGBoost": 366.52
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "02:00",
+      "coal": 16148,
+      "price": 394.78,
+      "coalModels": {
+        "Linear": 16360,
+        "RandomForest": 16684,
+        "Bagging": 16928,
+        "CatBoost": 16162,
+        "LightGBM": 15492,
+        "XGBoost": 15255
+      },
+      "priceModels": {
+        "Linear": 410.88,
+        "RandomForest": 397.96,
+        "Bagging": 409.92,
+        "CatBoost": 390.52,
+        "LightGBM": 379.64,
+        "XGBoost": 380.31
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "02:15",
+      "coal": 17946,
+      "price": 408.23,
+      "coalModels": {
+        "Linear": 17727,
+        "RandomForest": 18802,
+        "Bagging": 19111,
+        "CatBoost": 17582,
+        "LightGBM": 17312,
+        "XGBoost": 17124
+      },
+      "priceModels": {
+        "Linear": 469.52,
+        "RandomForest": 391.9,
+        "Bagging": 414.86,
+        "CatBoost": 400.44,
+        "LightGBM": 388.97,
+        "XGBoost": 384.93
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "02:30",
+      "coal": 18067,
+      "price": 410.05,
+      "coalModels": {
+        "Linear": 17882,
+        "RandomForest": 18932,
+        "Bagging": 19111,
+        "CatBoost": 17538,
+        "LightGBM": 17561,
+        "XGBoost": 17347
+      },
+      "priceModels": {
+        "Linear": 455.85,
+        "RandomForest": 383.64,
+        "Bagging": 422.21,
+        "CatBoost": 396.7,
+        "LightGBM": 408.14,
+        "XGBoost": 395.87
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "02:45",
+      "coal": 17558,
+      "price": 404.73,
+      "coalModels": {
+        "Linear": 17644,
+        "RandomForest": 18587,
+        "Bagging": 18215,
+        "CatBoost": 17111,
+        "LightGBM": 16998,
+        "XGBoost": 16759
+      },
+      "priceModels": {
+        "Linear": 439.77,
+        "RandomForest": 390.07,
+        "Bagging": 427.78,
+        "CatBoost": 392.22,
+        "LightGBM": 394.35,
+        "XGBoost": 386.12
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "03:00",
+      "coal": 17254,
+      "price": 398.87,
+      "coalModels": {
+        "Linear": 17483,
+        "RandomForest": 18118,
+        "Bagging": 17926,
+        "CatBoost": 16963,
+        "LightGBM": 16671,
+        "XGBoost": 16334
+      },
+      "priceModels": {
+        "Linear": 436.65,
+        "RandomForest": 385.68,
+        "Bagging": 427.78,
+        "CatBoost": 387.86,
+        "LightGBM": 382.43,
+        "XGBoost": 374.79
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "03:15",
+      "coal": 17107,
+      "price": 396.67,
+      "coalModels": {
+        "Linear": 17402,
+        "RandomForest": 17735,
+        "Bagging": 17851,
+        "CatBoost": 16764,
+        "LightGBM": 16609,
+        "XGBoost": 16241
+      },
+      "priceModels": {
+        "Linear": 427.67,
+        "RandomForest": 388.29,
+        "Bagging": 427.78,
+        "CatBoost": 386.25,
+        "LightGBM": 379.2,
+        "XGBoost": 372.61
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "03:30",
+      "coal": 17076,
+      "price": 397.17,
+      "coalModels": {
+        "Linear": 17313,
+        "RandomForest": 17687,
+        "Bagging": 17801,
+        "CatBoost": 16735,
+        "LightGBM": 16628,
+        "XGBoost": 16257
+      },
+      "priceModels": {
+        "Linear": 425.43,
+        "RandomForest": 392.12,
+        "Bagging": 427.78,
+        "CatBoost": 386.39,
+        "LightGBM": 380.13,
+        "XGBoost": 372.86
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "03:45",
+      "coal": 17004,
+      "price": 396.89,
+      "coalModels": {
+        "Linear": 17240,
+        "RandomForest": 17572,
+        "Bagging": 17752,
+        "CatBoost": 16709,
+        "LightGBM": 16597,
+        "XGBoost": 16119
+      },
+      "priceModels": {
+        "Linear": 422.42,
+        "RandomForest": 393.41,
+        "Bagging": 427.78,
+        "CatBoost": 385.74,
+        "LightGBM": 379.71,
+        "XGBoost": 373.96
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "04:00",
+      "coal": 16991,
+      "price": 396.78,
+      "coalModels": {
+        "Linear": 17193,
+        "RandomForest": 17562,
+        "Bagging": 17719,
+        "CatBoost": 16686,
+        "LightGBM": 16665,
+        "XGBoost": 16090
+      },
+      "priceModels": {
+        "Linear": 421.55,
+        "RandomForest": 392.04,
+        "Bagging": 428.08,
+        "CatBoost": 385.59,
+        "LightGBM": 381.3,
+        "XGBoost": 373.82
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "04:15",
+      "coal": 16898,
+      "price": 396.2,
+      "coalModels": {
+        "Linear": 17171,
+        "RandomForest": 16975,
+        "Bagging": 17696,
+        "CatBoost": 16666,
+        "LightGBM": 16767,
+        "XGBoost": 16073
+      },
+      "priceModels": {
+        "Linear": 415.71,
+        "RandomForest": 397.37,
+        "Bagging": 427.76,
+        "CatBoost": 384.5,
+        "LightGBM": 380.29,
+        "XGBoost": 373.13
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "04:30",
+      "coal": 16768,
+      "price": 392.78,
+      "coalModels": {
+        "Linear": 17118,
+        "RandomForest": 16945,
+        "Bagging": 17486,
+        "CatBoost": 16570,
+        "LightGBM": 16552,
+        "XGBoost": 15896
+      },
+      "priceModels": {
+        "Linear": 415.44,
+        "RandomForest": 392.55,
+        "Bagging": 422.43,
+        "CatBoost": 383.41,
+        "LightGBM": 374.57,
+        "XGBoost": 369.66
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "04:45",
+      "coal": 16738,
+      "price": 390.67,
+      "coalModels": {
+        "Linear": 17089,
+        "RandomForest": 16976,
+        "Bagging": 17440,
+        "CatBoost": 16526,
+        "LightGBM": 16499,
+        "XGBoost": 15856
+      },
+      "priceModels": {
+        "Linear": 415.29,
+        "RandomForest": 392.18,
+        "Bagging": 414.69,
+        "CatBoost": 382.58,
+        "LightGBM": 371.84,
+        "XGBoost": 368.52
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "05:00",
+      "coal": 16674,
+      "price": 389.9,
+      "coalModels": {
+        "Linear": 17061,
+        "RandomForest": 16812,
+        "Bagging": 17338,
+        "CatBoost": 16510,
+        "LightGBM": 16479,
+        "XGBoost": 15805
+      },
+      "priceModels": {
+        "Linear": 414.89,
+        "RandomForest": 390.83,
+        "Bagging": 414.66,
+        "CatBoost": 381.12,
+        "LightGBM": 371.9,
+        "XGBoost": 367.18
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "05:15",
+      "coal": 16697,
+      "price": 395.91,
+      "coalModels": {
+        "Linear": 17112,
+        "RandomForest": 16811,
+        "Bagging": 17338,
+        "CatBoost": 16512,
+        "LightGBM": 16523,
+        "XGBoost": 15844
+      },
+      "priceModels": {
+        "Linear": 414.77,
+        "RandomForest": 393.92,
+        "Bagging": 415.06,
+        "CatBoost": 386.81,
+        "LightGBM": 385.36,
+        "XGBoost": 380.72
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "05:30",
+      "coal": 16802,
+      "price": 399.17,
+      "coalModels": {
+        "Linear": 17118,
+        "RandomForest": 16909,
+        "Bagging": 17613,
+        "CatBoost": 16538,
+        "LightGBM": 16579,
+        "XGBoost": 16010
+      },
+      "priceModels": {
+        "Linear": 416.23,
+        "RandomForest": 396.83,
+        "Bagging": 415.06,
+        "CatBoost": 387.52,
+        "LightGBM": 393.44,
+        "XGBoost": 387.22
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "05:45",
+      "coal": 16769,
+      "price": 398.89,
+      "coalModels": {
+        "Linear": 17100,
+        "RandomForest": 16942,
+        "Bagging": 17440,
+        "CatBoost": 16535,
+        "LightGBM": 16598,
+        "XGBoost": 15960
+      },
+      "priceModels": {
+        "Linear": 415.36,
+        "RandomForest": 396.91,
+        "Bagging": 415.06,
+        "CatBoost": 387.38,
+        "LightGBM": 393.76,
+        "XGBoost": 386.13
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "06:00",
+      "coal": 16957,
+      "price": 403.13,
+      "coalModels": {
+        "Linear": 17141,
+        "RandomForest": 17094,
+        "Bagging": 17709,
+        "CatBoost": 16741,
+        "LightGBM": 16823,
+        "XGBoost": 16202
+      },
+      "priceModels": {
+        "Linear": 422.18,
+        "RandomForest": 401.66,
+        "Bagging": 414.17,
+        "CatBoost": 391.17,
+        "LightGBM": 400.75,
+        "XGBoost": 389.95
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "06:15",
+      "coal": 17070,
+      "price": 410.97,
+      "coalModels": {
+        "Linear": 16939,
+        "RandomForest": 17450,
+        "Bagging": 17779,
+        "CatBoost": 16854,
+        "LightGBM": 16840,
+        "XGBoost": 16544
+      },
+      "priceModels": {
+        "Linear": 433.49,
+        "RandomForest": 410.6,
+        "Bagging": 414.25,
+        "CatBoost": 399.83,
+        "LightGBM": 406.5,
+        "XGBoost": 401.98
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "06:30",
+      "coal": 17295,
+      "price": 414.28,
+      "coalModels": {
+        "Linear": 17100,
+        "RandomForest": 17804,
+        "Bagging": 18121,
+        "CatBoost": 17100,
+        "LightGBM": 17049,
+        "XGBoost": 16585
+      },
+      "priceModels": {
+        "Linear": 445.92,
+        "RandomForest": 404.91,
+        "Bagging": 416.21,
+        "CatBoost": 404.0,
+        "LightGBM": 410.55,
+        "XGBoost": 405.13
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "06:45",
+      "coal": 18141,
+      "price": 418.44,
+      "coalModels": {
+        "Linear": 17372,
+        "RandomForest": 18743,
+        "Bagging": 19086,
+        "CatBoost": 17714,
+        "LightGBM": 17958,
+        "XGBoost": 17972
+      },
+      "priceModels": {
+        "Linear": 463.91,
+        "RandomForest": 401.38,
+        "Bagging": 415.06,
+        "CatBoost": 409.32,
+        "LightGBM": 414.35,
+        "XGBoost": 407.75
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:00",
+      "coal": 18505,
+      "price": 424.16,
+      "coalModels": {
+        "Linear": 17691,
+        "RandomForest": 19168,
+        "Bagging": 19297,
+        "CatBoost": 18082,
+        "LightGBM": 18472,
+        "XGBoost": 18322
+      },
+      "priceModels": {
+        "Linear": 484.01,
+        "RandomForest": 410.27,
+        "Bagging": 415.06,
+        "CatBoost": 410.15,
+        "LightGBM": 416.6,
+        "XGBoost": 410.04
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:15",
+      "coal": 18595,
+      "price": 426.78,
+      "coalModels": {
+        "Linear": 18122,
+        "RandomForest": 19366,
+        "Bagging": 19176,
+        "CatBoost": 18336,
+        "LightGBM": 18423,
+        "XGBoost": 18153
+      },
+      "priceModels": {
+        "Linear": 506.86,
+        "RandomForest": 411.2,
+        "Bagging": 415.06,
+        "CatBoost": 408.82,
+        "LightGBM": 413.37,
+        "XGBoost": 406.76
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:30",
+      "coal": 18710,
+      "price": 429.26,
+      "coalModels": {
+        "Linear": 18247,
+        "RandomForest": 19440,
+        "Bagging": 18833,
+        "CatBoost": 18449,
+        "LightGBM": 18829,
+        "XGBoost": 18466
+      },
+      "priceModels": {
+        "Linear": 506.47,
+        "RandomForest": 419.35,
+        "Bagging": 412.57,
+        "CatBoost": 410.71,
+        "LightGBM": 420.13,
+        "XGBoost": 407.5
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:45",
+      "coal": 18610,
+      "price": 423.44,
+      "coalModels": {
+        "Linear": 17962,
+        "RandomForest": 19405,
+        "Bagging": 19374,
+        "CatBoost": 18361,
+        "LightGBM": 18444,
+        "XGBoost": 18125
+      },
+      "priceModels": {
+        "Linear": 492.97,
+        "RandomForest": 417.81,
+        "Bagging": 401.75,
+        "CatBoost": 406.59,
+        "LightGBM": 417.96,
+        "XGBoost": 404.29
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "08:00",
+      "coal": 18117,
+      "price": 422.15,
+      "coalModels": {
+        "Linear": 17583,
+        "RandomForest": 19296,
+        "Bagging": 19230,
+        "CatBoost": 18060,
+        "LightGBM": 17349,
+        "XGBoost": 17211
+      },
+      "priceModels": {
+        "Linear": 479.9,
+        "RandomForest": 423.36,
+        "Bagging": 395.89,
+        "CatBoost": 404.31,
+        "LightGBM": 423.56,
+        "XGBoost": 406.4
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "08:15",
+      "coal": 17534,
+      "price": 414.36,
+      "coalModels": {
+        "Linear": 17132,
+        "RandomForest": 18719,
+        "Bagging": 18288,
+        "CatBoost": 17508,
+        "LightGBM": 16917,
+        "XGBoost": 16662
+      },
+      "priceModels": {
+        "Linear": 453.97,
+        "RandomForest": 408.06,
+        "Bagging": 399.11,
+        "CatBoost": 402.28,
+        "LightGBM": 422.15,
+        "XGBoost": 401.26
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "08:30",
+      "coal": 16807,
+      "price": 408.25,
+      "coalModels": {
+        "Linear": 16488,
+        "RandomForest": 17980,
+        "Bagging": 17783,
+        "CatBoost": 16962,
+        "LightGBM": 15929,
+        "XGBoost": 15732
+      },
+      "priceModels": {
+        "Linear": 425.24,
+        "RandomForest": 411.21,
+        "Bagging": 400.3,
+        "CatBoost": 394.83,
+        "LightGBM": 417.89,
+        "XGBoost": 400.65
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "08:45",
+      "coal": 15981,
+      "price": 392.8,
+      "coalModels": {
+        "Linear": 15791,
+        "RandomForest": 16830,
+        "Bagging": 16830,
+        "CatBoost": 16146,
+        "LightGBM": 15254,
+        "XGBoost": 15064
+      },
+      "priceModels": {
+        "Linear": 383.39,
+        "RandomForest": 394.54,
+        "Bagging": 386.6,
+        "CatBoost": 385.44,
+        "LightGBM": 408.99,
+        "XGBoost": 398.13
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "09:00",
+      "coal": 14579,
+      "price": 354.84,
+      "coalModels": {
+        "Linear": 14975,
+        "RandomForest": 15338,
+        "Bagging": 15539,
+        "CatBoost": 14259,
+        "LightGBM": 13875,
+        "XGBoost": 13449
+      },
+      "priceModels": {
+        "Linear": 335.79,
+        "RandomForest": 357.05,
+        "Bagging": 363.82,
+        "CatBoost": 345.81,
+        "LightGBM": 359.5,
+        "XGBoost": 367.76
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "09:15",
+      "coal": 13535,
+      "price": 305.11,
+      "coalModels": {
+        "Linear": 14231,
+        "RandomForest": 14104,
+        "Bagging": 14401,
+        "CatBoost": 13187,
+        "LightGBM": 12706,
+        "XGBoost": 12522
+      },
+      "priceModels": {
+        "Linear": 291.16,
+        "RandomForest": 325.1,
+        "Bagging": 351.45,
+        "CatBoost": 294.49,
+        "LightGBM": 291.11,
+        "XGBoost": 278.6
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "09:30",
+      "coal": 12979,
+      "price": 270.92,
+      "coalModels": {
+        "Linear": 13600,
+        "RandomForest": 12988,
+        "Bagging": 13842,
+        "CatBoost": 12475,
+        "LightGBM": 12478,
+        "XGBoost": 12416
+      },
+      "priceModels": {
+        "Linear": 261.75,
+        "RandomForest": 269.79,
+        "Bagging": 322.98,
+        "CatBoost": 260.69,
+        "LightGBM": 256.15,
+        "XGBoost": 256.19
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "09:45",
+      "coal": 12596,
+      "price": 235.13,
+      "coalModels": {
+        "Linear": 13081,
+        "RandomForest": 12661,
+        "Bagging": 13467,
+        "CatBoost": 12066,
+        "LightGBM": 12059,
+        "XGBoost": 12173
+      },
+      "priceModels": {
+        "Linear": 234.73,
+        "RandomForest": 250.42,
+        "Bagging": 255.12,
+        "CatBoost": 219.3,
+        "LightGBM": 235.02,
+        "XGBoost": 217.27
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "10:00",
+      "coal": 12402,
+      "price": 203.4,
+      "coalModels": {
+        "Linear": 12653,
+        "RandomForest": 12541,
+        "Bagging": 13488,
+        "CatBoost": 11704,
+        "LightGBM": 11970,
+        "XGBoost": 11981
+      },
+      "priceModels": {
+        "Linear": 213.04,
+        "RandomForest": 211.16,
+        "Bagging": 229.74,
+        "CatBoost": 199.51,
+        "LightGBM": 199.46,
+        "XGBoost": 168.31
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "10:15",
+      "coal": 12229,
+      "price": 201.42,
+      "coalModels": {
+        "Linear": 12365,
+        "RandomForest": 12261,
+        "Bagging": 13507,
+        "CatBoost": 11516,
+        "LightGBM": 11771,
+        "XGBoost": 11879
+      },
+      "priceModels": {
+        "Linear": 194.71,
+        "RandomForest": 217.06,
+        "Bagging": 210.77,
+        "CatBoost": 198.92,
+        "LightGBM": 203.66,
+        "XGBoost": 183.36
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "10:30",
+      "coal": 12128,
+      "price": 206.23,
+      "coalModels": {
+        "Linear": 12069,
+        "RandomForest": 11950,
+        "Bagging": 13713,
+        "CatBoost": 11520,
+        "LightGBM": 11649,
+        "XGBoost": 11804
+      },
+      "priceModels": {
+        "Linear": 179.42,
+        "RandomForest": 208.13,
+        "Bagging": 232.68,
+        "CatBoost": 189.01,
+        "LightGBM": 230.46,
+        "XGBoost": 199.53
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "10:45",
+      "coal": 12076,
+      "price": 226.0,
+      "coalModels": {
+        "Linear": 11824,
+        "RandomForest": 11663,
+        "Bagging": 14033,
+        "CatBoost": 11457,
+        "LightGBM": 11730,
+        "XGBoost": 11686
+      },
+      "priceModels": {
+        "Linear": 166.98,
+        "RandomForest": 214.64,
+        "Bagging": 316.84,
+        "CatBoost": 177.04,
+        "LightGBM": 238.71,
+        "XGBoost": 247.6
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "11:00",
+      "coal": 12047,
+      "price": 232.9,
+      "coalModels": {
+        "Linear": 11722,
+        "RandomForest": 11609,
+        "Bagging": 13981,
+        "CatBoost": 11443,
+        "LightGBM": 11658,
+        "XGBoost": 11814
+      },
+      "priceModels": {
+        "Linear": 165.8,
+        "RandomForest": 227.41,
+        "Bagging": 325.81,
+        "CatBoost": 175.91,
+        "LightGBM": 261.47,
+        "XGBoost": 247.23
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "11:15",
+      "coal": 12755,
+      "price": 207.85,
+      "coalModels": {
+        "Linear": 12933,
+        "RandomForest": 13283,
+        "Bagging": 13946,
+        "CatBoost": 11987,
+        "LightGBM": 11974,
+        "XGBoost": 12338
+      },
+      "priceModels": {
+        "Linear": 234.23,
+        "RandomForest": 263.44,
+        "Bagging": 174.13,
+        "CatBoost": 227.29,
+        "LightGBM": 176.48,
+        "XGBoost": 167.57
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "11:30",
+      "coal": 12888,
+      "price": 218.23,
+      "coalModels": {
+        "Linear": 13138,
+        "RandomForest": 13190,
+        "Bagging": 13964,
+        "CatBoost": 12017,
+        "LightGBM": 12299,
+        "XGBoost": 12638
+      },
+      "priceModels": {
+        "Linear": 226.28,
+        "RandomForest": 272.93,
+        "Bagging": 196.86,
+        "CatBoost": 224.21,
+        "LightGBM": 195.39,
+        "XGBoost": 190.93
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "11:45",
+      "coal": 12776,
+      "price": 207.17,
+      "coalModels": {
+        "Linear": 12898,
+        "RandomForest": 13010,
+        "Bagging": 14075,
+        "CatBoost": 11814,
+        "LightGBM": 12288,
+        "XGBoost": 12480
+      },
+      "priceModels": {
+        "Linear": 207.54,
+        "RandomForest": 256.25,
+        "Bagging": 200.66,
+        "CatBoost": 204.03,
+        "LightGBM": 203.46,
+        "XGBoost": 169.55
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "12:00",
+      "coal": 12354,
+      "price": 203.32,
+      "coalModels": {
+        "Linear": 12561,
+        "RandomForest": 12289,
+        "Bagging": 14102,
+        "CatBoost": 11543,
+        "LightGBM": 11853,
+        "XGBoost": 11687
+      },
+      "priceModels": {
+        "Linear": 190.05,
+        "RandomForest": 255.68,
+        "Bagging": 205.07,
+        "CatBoost": 196.14,
+        "LightGBM": 198.98,
+        "XGBoost": 172.82
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "12:15",
+      "coal": 11386,
+      "price": 183.05,
+      "coalModels": {
+        "Linear": 12394,
+        "RandomForest": 11749,
+        "Bagging": 10999,
+        "CatBoost": 11262,
+        "LightGBM": 10920,
+        "XGBoost": 10947
+      },
+      "priceModels": {
+        "Linear": 183.68,
+        "RandomForest": 194.59,
+        "Bagging": 226.84,
+        "CatBoost": 167.69,
+        "LightGBM": 164.08,
+        "XGBoost": 163.16
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "12:30",
+      "coal": 11247,
+      "price": 182.71,
+      "coalModels": {
+        "Linear": 12342,
+        "RandomForest": 11750,
+        "Bagging": 10547,
+        "CatBoost": 11223,
+        "LightGBM": 10763,
+        "XGBoost": 10820
+      },
+      "priceModels": {
+        "Linear": 185.35,
+        "RandomForest": 198.35,
+        "Bagging": 211.87,
+        "CatBoost": 170.57,
+        "LightGBM": 163.28,
+        "XGBoost": 167.82
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "12:45",
+      "coal": 11339,
+      "price": 180.42,
+      "coalModels": {
+        "Linear": 12417,
+        "RandomForest": 11775,
+        "Bagging": 10989,
+        "CatBoost": 11214,
+        "LightGBM": 10786,
+        "XGBoost": 10805
+      },
+      "priceModels": {
+        "Linear": 192.17,
+        "RandomForest": 204.16,
+        "Bagging": 189.16,
+        "CatBoost": 171.99,
+        "LightGBM": 157.58,
+        "XGBoost": 167.4
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "13:00",
+      "coal": 11450,
+      "price": 177.07,
+      "coalModels": {
+        "Linear": 12617,
+        "RandomForest": 11734,
+        "Bagging": 11295,
+        "CatBoost": 11299,
+        "LightGBM": 10849,
+        "XGBoost": 10851
+      },
+      "priceModels": {
+        "Linear": 207.46,
+        "RandomForest": 202.09,
+        "Bagging": 177.95,
+        "CatBoost": 179.08,
+        "LightGBM": 141.83,
+        "XGBoost": 153.02
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "13:15",
+      "coal": 12454,
+      "price": 199.39,
+      "coalModels": {
+        "Linear": 13079,
+        "RandomForest": 12194,
+        "Bagging": 13852,
+        "CatBoost": 11895,
+        "LightGBM": 11706,
+        "XGBoost": 11910
+      },
+      "priceModels": {
+        "Linear": 233.0,
+        "RandomForest": 224.08,
+        "Bagging": 187.08,
+        "CatBoost": 192.34,
+        "LightGBM": 170.44,
+        "XGBoost": 188.61
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "13:30",
+      "coal": 12781,
+      "price": 250.95,
+      "coalModels": {
+        "Linear": 13459,
+        "RandomForest": 12677,
+        "Bagging": 13981,
+        "CatBoost": 12206,
+        "LightGBM": 12128,
+        "XGBoost": 12153
+      },
+      "priceModels": {
+        "Linear": 252.93,
+        "RandomForest": 254.06,
+        "Bagging": 295.63,
+        "CatBoost": 236.13,
+        "LightGBM": 228.32,
+        "XGBoost": 240.59
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "13:45",
+      "coal": 13059,
+      "price": 277.3,
+      "coalModels": {
+        "Linear": 13835,
+        "RandomForest": 13025,
+        "Bagging": 14124,
+        "CatBoost": 12593,
+        "LightGBM": 12345,
+        "XGBoost": 12352
+      },
+      "priceModels": {
+        "Linear": 274.9,
+        "RandomForest": 289.34,
+        "Bagging": 309.38,
+        "CatBoost": 263.43,
+        "LightGBM": 269.36,
+        "XGBoost": 258.74
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:00",
+      "coal": 13420,
+      "price": 294.37,
+      "coalModels": {
+        "Linear": 14214,
+        "RandomForest": 13779,
+        "Bagging": 14255,
+        "CatBoost": 13042,
+        "LightGBM": 12610,
+        "XGBoost": 12557
+      },
+      "priceModels": {
+        "Linear": 296.08,
+        "RandomForest": 312.57,
+        "Bagging": 330.92,
+        "CatBoost": 282.28,
+        "LightGBM": 287.67,
+        "XGBoost": 257.94
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:15",
+      "coal": 13850,
+      "price": 316.01,
+      "coalModels": {
+        "Linear": 14688,
+        "RandomForest": 14585,
+        "Bagging": 14375,
+        "CatBoost": 13492,
+        "LightGBM": 12924,
+        "XGBoost": 12980
+      },
+      "priceModels": {
+        "Linear": 315.91,
+        "RandomForest": 346.08,
+        "Bagging": 346.45,
+        "CatBoost": 312.74,
+        "LightGBM": 307.79,
+        "XGBoost": 267.24
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:30",
+      "coal": 14283,
+      "price": 342.96,
+      "coalModels": {
+        "Linear": 15246,
+        "RandomForest": 14978,
+        "Bagging": 14766,
+        "CatBoost": 13939,
+        "LightGBM": 13472,
+        "XGBoost": 13236
+      },
+      "priceModels": {
+        "Linear": 339.47,
+        "RandomForest": 350.27,
+        "Bagging": 356.85,
+        "CatBoost": 350.62,
+        "LightGBM": 340.34,
+        "XGBoost": 319.94
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:45",
+      "coal": 14861,
+      "price": 357.88,
+      "coalModels": {
+        "Linear": 15803,
+        "RandomForest": 15539,
+        "Bagging": 15540,
+        "CatBoost": 14381,
+        "LightGBM": 13964,
+        "XGBoost": 13867
+      },
+      "priceModels": {
+        "Linear": 361.3,
+        "RandomForest": 352.56,
+        "Bagging": 366.22,
+        "CatBoost": 360.0,
+        "LightGBM": 362.46,
+        "XGBoost": 345.08
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "15:00",
+      "coal": 15400,
+      "price": 376.19,
+      "coalModels": {
+        "Linear": 16362,
+        "RandomForest": 15979,
+        "Bagging": 15634,
+        "CatBoost": 15217,
+        "LightGBM": 14607,
+        "XGBoost": 14553
+      },
+      "priceModels": {
+        "Linear": 383.47,
+        "RandomForest": 371.37,
+        "Bagging": 375.85,
+        "CatBoost": 369.88,
+        "LightGBM": 386.11,
+        "XGBoost": 371.11
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "15:15",
+      "coal": 16310,
+      "price": 396.88,
+      "coalModels": {
+        "Linear": 16599,
+        "RandomForest": 16819,
+        "Bagging": 16915,
+        "CatBoost": 15894,
+        "LightGBM": 15785,
+        "XGBoost": 15807
+      },
+      "priceModels": {
+        "Linear": 404.66,
+        "RandomForest": 398.83,
+        "Bagging": 403.7,
+        "CatBoost": 390.56,
+        "LightGBM": 395.7,
+        "XGBoost": 388.37
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "15:30",
+      "coal": 17250,
+      "price": 417.74,
+      "coalModels": {
+        "Linear": 17258,
+        "RandomForest": 18002,
+        "Bagging": 17745,
+        "CatBoost": 16994,
+        "LightGBM": 16762,
+        "XGBoost": 16723
+      },
+      "priceModels": {
+        "Linear": 435.04,
+        "RandomForest": 414.69,
+        "Bagging": 427.46,
+        "CatBoost": 405.14,
+        "LightGBM": 416.69,
+        "XGBoost": 408.6
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "15:45",
+      "coal": 17982,
+      "price": 426.5,
+      "coalModels": {
+        "Linear": 18027,
+        "RandomForest": 18760,
+        "Bagging": 18119,
+        "CatBoost": 17728,
+        "LightGBM": 17610,
+        "XGBoost": 17634
+      },
+      "priceModels": {
+        "Linear": 461.43,
+        "RandomForest": 417.17,
+        "Bagging": 427.82,
+        "CatBoost": 414.33,
+        "LightGBM": 423.66,
+        "XGBoost": 415.73
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "16:00",
+      "coal": 19418,
+      "price": 435.13,
+      "coalModels": {
+        "Linear": 18715,
+        "RandomForest": 19777,
+        "Bagging": 20860,
+        "CatBoost": 18915,
+        "LightGBM": 19107,
+        "XGBoost": 19119
+      },
+      "priceModels": {
+        "Linear": 490.02,
+        "RandomForest": 422.43,
+        "Bagging": 427.98,
+        "CatBoost": 422.28,
+        "LightGBM": 427.91,
+        "XGBoost": 421.27
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "16:15",
+      "coal": 20384,
+      "price": 440.67,
+      "coalModels": {
+        "Linear": 19001,
+        "RandomForest": 21029,
+        "Bagging": 21610,
+        "CatBoost": 19949,
+        "LightGBM": 20367,
+        "XGBoost": 20372
+      },
+      "priceModels": {
+        "Linear": 494.75,
+        "RandomForest": 432.49,
+        "Bagging": 427.86,
+        "CatBoost": 428.85,
+        "LightGBM": 433.37,
+        "XGBoost": 427.43
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "16:30",
+      "coal": 20872,
+      "price": 444.5,
+      "coalModels": {
+        "Linear": 19505,
+        "RandomForest": 21460,
+        "Bagging": 21903,
+        "CatBoost": 20433,
+        "LightGBM": 21257,
+        "XGBoost": 20691
+      },
+      "priceModels": {
+        "Linear": 513.29,
+        "RandomForest": 433.54,
+        "Bagging": 427.44,
+        "CatBoost": 428.45,
+        "LightGBM": 432.69,
+        "XGBoost": 432.56
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "16:45",
+      "coal": 20913,
+      "price": 445.02,
+      "coalModels": {
+        "Linear": 19780,
+        "RandomForest": 21313,
+        "Bagging": 21795,
+        "CatBoost": 20536,
+        "LightGBM": 21220,
+        "XGBoost": 20851
+      },
+      "priceModels": {
+        "Linear": 524.96,
+        "RandomForest": 426.32,
+        "Bagging": 427.44,
+        "CatBoost": 428.2,
+        "LightGBM": 432.21,
+        "XGBoost": 432.26
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:00",
+      "coal": 20877,
+      "price": 444.03,
+      "coalModels": {
+        "Linear": 19966,
+        "RandomForest": 21247,
+        "Bagging": 21679,
+        "CatBoost": 20542,
+        "LightGBM": 21040,
+        "XGBoost": 20796
+      },
+      "priceModels": {
+        "Linear": 532.25,
+        "RandomForest": 425.99,
+        "Bagging": 424.31,
+        "CatBoost": 426.2,
+        "LightGBM": 431.07,
+        "XGBoost": 425.65
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:15",
+      "coal": 20580,
+      "price": 438.94,
+      "coalModels": {
+        "Linear": 20004,
+        "RandomForest": 21144,
+        "Bagging": 21584,
+        "CatBoost": 20065,
+        "LightGBM": 20293,
+        "XGBoost": 20373
+      },
+      "priceModels": {
+        "Linear": 525.33,
+        "RandomForest": 423.71,
+        "Bagging": 426.12,
+        "CatBoost": 418.69,
+        "LightGBM": 424.01,
+        "XGBoost": 417.3
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:30",
+      "coal": 20235,
+      "price": 439.41,
+      "coalModels": {
+        "Linear": 20071,
+        "RandomForest": 20992,
+        "Bagging": 21560,
+        "CatBoost": 19299,
+        "LightGBM": 19840,
+        "XGBoost": 19578
+      },
+      "priceModels": {
+        "Linear": 535.35,
+        "RandomForest": 424.59,
+        "Bagging": 425.79,
+        "CatBoost": 420.7,
+        "LightGBM": 419.35,
+        "XGBoost": 412.09
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:45",
+      "coal": 20142,
+      "price": 436.24,
+      "coalModels": {
+        "Linear": 20038,
+        "RandomForest": 20893,
+        "Bagging": 21469,
+        "CatBoost": 19236,
+        "LightGBM": 19659,
+        "XGBoost": 19488
+      },
+      "priceModels": {
+        "Linear": 532.92,
+        "RandomForest": 418.13,
+        "Bagging": 425.79,
+        "CatBoost": 416.55,
+        "LightGBM": 417.11,
+        "XGBoost": 408.61
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "18:00",
+      "coal": 19702,
+      "price": 425.86,
+      "coalModels": {
+        "Linear": 19775,
+        "RandomForest": 20508,
+        "Bagging": 21469,
+        "CatBoost": 18962,
+        "LightGBM": 18837,
+        "XGBoost": 18595
+      },
+      "priceModels": {
+        "Linear": 514.05,
+        "RandomForest": 409.88,
+        "Bagging": 425.48,
+        "CatBoost": 410.16,
+        "LightGBM": 400.88,
+        "XGBoost": 396.25
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "18:15",
+      "coal": 19532,
+      "price": 420.79,
+      "coalModels": {
+        "Linear": 19593,
+        "RandomForest": 20303,
+        "Bagging": 21257,
+        "CatBoost": 18788,
+        "LightGBM": 18733,
+        "XGBoost": 18449
+      },
+      "priceModels": {
+        "Linear": 502.27,
+        "RandomForest": 401.48,
+        "Bagging": 425.48,
+        "CatBoost": 406.1,
+        "LightGBM": 399.82,
+        "XGBoost": 391.36
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "18:30",
+      "coal": 19288,
+      "price": 415.9,
+      "coalModels": {
+        "Linear": 19309,
+        "RandomForest": 20206,
+        "Bagging": 21188,
+        "CatBoost": 18466,
+        "LightGBM": 18365,
+        "XGBoost": 18127
+      },
+      "priceModels": {
+        "Linear": 486.4,
+        "RandomForest": 398.4,
+        "Bagging": 425.48,
+        "CatBoost": 406.15,
+        "LightGBM": 392.75,
+        "XGBoost": 387.74
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "18:45",
+      "coal": 18921,
+      "price": 412.46,
+      "coalModels": {
+        "Linear": 19052,
+        "RandomForest": 19855,
+        "Bagging": 20769,
+        "CatBoost": 18258,
+        "LightGBM": 17843,
+        "XGBoost": 17692
+      },
+      "priceModels": {
+        "Linear": 475.29,
+        "RandomForest": 402.69,
+        "Bagging": 421.85,
+        "CatBoost": 403.59,
+        "LightGBM": 388.56,
+        "XGBoost": 383.93
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "19:00",
+      "coal": 18270,
+      "price": 408.62,
+      "coalModels": {
+        "Linear": 18831,
+        "RandomForest": 19332,
+        "Bagging": 19633,
+        "CatBoost": 17853,
+        "LightGBM": 17035,
+        "XGBoost": 16884
+      },
+      "priceModels": {
+        "Linear": 466.58,
+        "RandomForest": 403.67,
+        "Bagging": 422.15,
+        "CatBoost": 399.21,
+        "LightGBM": 385.43,
+        "XGBoost": 375.88
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "19:15",
+      "coal": 17954,
+      "price": 411.07,
+      "coalModels": {
+        "Linear": 18623,
+        "RandomForest": 18961,
+        "Bagging": 18971,
+        "CatBoost": 17498,
+        "LightGBM": 16768,
+        "XGBoost": 16845
+      },
+      "priceModels": {
+        "Linear": 460.28,
+        "RandomForest": 401.7,
+        "Bagging": 422.15,
+        "CatBoost": 397.45,
+        "LightGBM": 397.81,
+        "XGBoost": 388.57
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "19:30",
+      "coal": 17585,
+      "price": 412.02,
+      "coalModels": {
+        "Linear": 18497,
+        "RandomForest": 18498,
+        "Bagging": 18262,
+        "CatBoost": 17234,
+        "LightGBM": 16583,
+        "XGBoost": 16377
+      },
+      "priceModels": {
+        "Linear": 455.48,
+        "RandomForest": 405.24,
+        "Bagging": 422.15,
+        "CatBoost": 395.8,
+        "LightGBM": 400.96,
+        "XGBoost": 394.04
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "19:45",
+      "coal": 17451,
+      "price": 408.08,
+      "coalModels": {
+        "Linear": 18337,
+        "RandomForest": 18424,
+        "Bagging": 18212,
+        "CatBoost": 17024,
+        "LightGBM": 16379,
+        "XGBoost": 16268
+      },
+      "priceModels": {
+        "Linear": 447.03,
+        "RandomForest": 404.4,
+        "Bagging": 421.81,
+        "CatBoost": 394.71,
+        "LightGBM": 392.65,
+        "XGBoost": 389.2
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "20:00",
+      "coal": 17323,
+      "price": 404.33,
+      "coalModels": {
+        "Linear": 18116,
+        "RandomForest": 18331,
+        "Bagging": 18163,
+        "CatBoost": 16902,
+        "LightGBM": 16245,
+        "XGBoost": 16123
+      },
+      "priceModels": {
+        "Linear": 433.82,
+        "RandomForest": 404.63,
+        "Bagging": 420.69,
+        "CatBoost": 393.36,
+        "LightGBM": 389.87,
+        "XGBoost": 384.72
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "20:15",
+      "coal": 17082,
+      "price": 402.76,
+      "coalModels": {
+        "Linear": 17977,
+        "RandomForest": 18122,
+        "Bagging": 17683,
+        "CatBoost": 16613,
+        "LightGBM": 16156,
+        "XGBoost": 15877
+      },
+      "priceModels": {
+        "Linear": 424.16,
+        "RandomForest": 411.43,
+        "Bagging": 418.89,
+        "CatBoost": 390.77,
+        "LightGBM": 388.79,
+        "XGBoost": 383.44
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "20:30",
+      "coal": 17680,
+      "price": 413.14,
+      "coalModels": {
+        "Linear": 17939,
+        "RandomForest": 18696,
+        "Bagging": 17966,
+        "CatBoost": 17418,
+        "LightGBM": 17056,
+        "XGBoost": 16985
+      },
+      "priceModels": {
+        "Linear": 428.99,
+        "RandomForest": 420.29,
+        "Bagging": 425.08,
+        "CatBoost": 399.61,
+        "LightGBM": 408.63,
+        "XGBoost": 397.21
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "20:45",
+      "coal": 17821,
+      "price": 412.29,
+      "coalModels": {
+        "Linear": 17930,
+        "RandomForest": 18718,
+        "Bagging": 18033,
+        "CatBoost": 17661,
+        "LightGBM": 17366,
+        "XGBoost": 17214
+      },
+      "priceModels": {
+        "Linear": 430.77,
+        "RandomForest": 414.6,
+        "Bagging": 425.41,
+        "CatBoost": 400.44,
+        "LightGBM": 405.26,
+        "XGBoost": 398.31
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "21:00",
+      "coal": 17862,
+      "price": 412.8,
+      "coalModels": {
+        "Linear": 17894,
+        "RandomForest": 18512,
+        "Bagging": 18066,
+        "CatBoost": 17727,
+        "LightGBM": 17533,
+        "XGBoost": 17438
+      },
+      "priceModels": {
+        "Linear": 432.02,
+        "RandomForest": 415.59,
+        "Bagging": 425.95,
+        "CatBoost": 400.42,
+        "LightGBM": 406.89,
+        "XGBoost": 396.97
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "21:15",
+      "coal": 17973,
+      "price": 415.24,
+      "coalModels": {
+        "Linear": 17934,
+        "RandomForest": 18555,
+        "Bagging": 18103,
+        "CatBoost": 17834,
+        "LightGBM": 17717,
+        "XGBoost": 17695
+      },
+      "priceModels": {
+        "Linear": 435.02,
+        "RandomForest": 418.4,
+        "Bagging": 426.76,
+        "CatBoost": 400.24,
+        "LightGBM": 411.78,
+        "XGBoost": 400.41
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "21:30",
+      "coal": 17811,
+      "price": 408.59,
+      "coalModels": {
+        "Linear": 17794,
+        "RandomForest": 18364,
+        "Bagging": 17988,
+        "CatBoost": 17688,
+        "LightGBM": 17568,
+        "XGBoost": 17463
+      },
+      "priceModels": {
+        "Linear": 423.88,
+        "RandomForest": 413.67,
+        "Bagging": 426.1,
+        "CatBoost": 392.74,
+        "LightGBM": 402.0,
+        "XGBoost": 394.46
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "21:45",
+      "coal": 17525,
+      "price": 403.88,
+      "coalModels": {
+        "Linear": 17572,
+        "RandomForest": 17938,
+        "Bagging": 17508,
+        "CatBoost": 17391,
+        "LightGBM": 17410,
+        "XGBoost": 17321
+      },
+      "priceModels": {
+        "Linear": 413.24,
+        "RandomForest": 409.57,
+        "Bagging": 424.54,
+        "CatBoost": 390.21,
+        "LightGBM": 396.19,
+        "XGBoost": 390.74
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "22:00",
+      "coal": 17334,
+      "price": 404.3,
+      "coalModels": {
+        "Linear": 17365,
+        "RandomForest": 17624,
+        "Bagging": 17485,
+        "CatBoost": 17208,
+        "LightGBM": 17077,
+        "XGBoost": 17236
+      },
+      "priceModels": {
+        "Linear": 414.12,
+        "RandomForest": 404.43,
+        "Bagging": 424.85,
+        "CatBoost": 393.18,
+        "LightGBM": 400.45,
+        "XGBoost": 390.05
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "22:15",
+      "coal": 16833,
+      "price": 396.12,
+      "coalModels": {
+        "Linear": 17073,
+        "RandomForest": 16925,
+        "Bagging": 17109,
+        "CatBoost": 16427,
+        "LightGBM": 16497,
+        "XGBoost": 16930
+      },
+      "priceModels": {
+        "Linear": 397.8,
+        "RandomForest": 406.39,
+        "Bagging": 421.08,
+        "CatBoost": 384.86,
+        "LightGBM": 388.09,
+        "XGBoost": 379.51
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "22:30",
+      "coal": 16820,
+      "price": 395.66,
+      "coalModels": {
+        "Linear": 16934,
+        "RandomForest": 17095,
+        "Bagging": 16998,
+        "CatBoost": 16284,
+        "LightGBM": 16611,
+        "XGBoost": 16956
+      },
+      "priceModels": {
+        "Linear": 396.35,
+        "RandomForest": 404.81,
+        "Bagging": 414.02,
+        "CatBoost": 384.57,
+        "LightGBM": 392.47,
+        "XGBoost": 382.63
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "22:45",
+      "coal": 16259,
+      "price": 384.5,
+      "coalModels": {
+        "Linear": 16755,
+        "RandomForest": 16273,
+        "Bagging": 16317,
+        "CatBoost": 15775,
+        "LightGBM": 16097,
+        "XGBoost": 16279
+      },
+      "priceModels": {
+        "Linear": 388.87,
+        "RandomForest": 392.97,
+        "Bagging": 400.08,
+        "CatBoost": 377.67,
+        "LightGBM": 377.32,
+        "XGBoost": 370.68
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "23:00",
+      "coal": 15886,
+      "price": 382.17,
+      "coalModels": {
+        "Linear": 16547,
+        "RandomForest": 15975,
+        "Bagging": 15204,
+        "CatBoost": 15432,
+        "LightGBM": 16049,
+        "XGBoost": 16049
+      },
+      "priceModels": {
+        "Linear": 380.68,
+        "RandomForest": 395.38,
+        "Bagging": 390.45,
+        "CatBoost": 373.63,
+        "LightGBM": 381.03,
+        "XGBoost": 372.21
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "23:15",
+      "coal": 15785,
+      "price": 380.94,
+      "coalModels": {
+        "Linear": 16450,
+        "RandomForest": 15788,
+        "Bagging": 15122,
+        "CatBoost": 15350,
+        "LightGBM": 15805,
+        "XGBoost": 16137
+      },
+      "priceModels": {
+        "Linear": 375.59,
+        "RandomForest": 392.33,
+        "Bagging": 391.03,
+        "CatBoost": 371.07,
+        "LightGBM": 384.67,
+        "XGBoost": 371.5
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "23:30",
+      "coal": 15592,
+      "price": 375.57,
+      "coalModels": {
+        "Linear": 16250,
+        "RandomForest": 15547,
+        "Bagging": 15314,
+        "CatBoost": 15098,
+        "LightGBM": 15464,
+        "XGBoost": 15818
+      },
+      "priceModels": {
+        "Linear": 362.81,
+        "RandomForest": 392.56,
+        "Bagging": 391.42,
+        "CatBoost": 366.51,
+        "LightGBM": 374.7,
+        "XGBoost": 365.85
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "23:45",
+      "coal": 15159,
+      "price": 365.61,
+      "coalModels": {
+        "Linear": 16002,
+        "RandomForest": 15111,
+        "Bagging": 14818,
+        "CatBoost": 14630,
+        "LightGBM": 15131,
+        "XGBoost": 15185
+      },
+      "priceModels": {
+        "Linear": 350.1,
+        "RandomForest": 380.58,
+        "Bagging": 377.35,
+        "CatBoost": 358.48,
+        "LightGBM": 369.96,
+        "XGBoost": 357.47
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "24:00",
+      "coal": 14903,
+      "price": 357.18,
+      "coalModels": {
+        "Linear": 15793,
+        "RandomForest": 14977,
+        "Bagging": 14444,
+        "CatBoost": 14337,
+        "LightGBM": 14931,
+        "XGBoost": 14856
+      },
+      "priceModels": {
+        "Linear": 341.31,
+        "RandomForest": 369.56,
+        "Bagging": 378.1,
+        "CatBoost": 355.18,
+        "LightGBM": 356.31,
+        "XGBoost": 342.94
+      }
+    }
+  ],
+  "dates": [
+    "2026-11-30"
+  ],
+  "summary": {
+    "points": 96,
+    "days": 1
+  },
+  "resultFile": "河北电网披露及电价预估数据-20261130.xlsx"
+}

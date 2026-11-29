@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T02:42:33.495Z",
+  "updatedAt": "2026-11-29T01:50:37.354Z",
   "monthly": {
     "2026年7月月度集中竞价交易结果.xlsx": {
       "fileName": "2026年7月月度集中竞价交易结果.xlsx",
@@ -22309,9 +22309,9 @@
       "periodValue": "2026-12-early",
       "rows": [
         {
+          "partyRole": "buyer",
           "serial": "1",
           "sellerName": "马头热电9号机",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h8:07:00-08:00",
@@ -22323,9 +22323,9 @@
           "memberName": "大唐河北发电有限公司马头热电分公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "2",
           "sellerName": "华润（北京）电力售电",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h17:16:00-17:00",
@@ -22337,9 +22337,9 @@
           "memberName": "华润（北京）电力销售有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "3",
           "sellerName": "河北建投售电",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h17:16:00-17:00",
@@ -22351,9 +22351,9 @@
           "memberName": "河北建投电力科技服务有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "4",
           "sellerName": "隆尧天唯热电",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h8:07:00-08:00",
@@ -22365,9 +22365,9 @@
           "memberName": "隆尧天唯热电有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "5",
           "sellerName": "鑫泰能源售电",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h8:07:00-08:00",
@@ -22379,9 +22379,9 @@
           "memberName": "北京鑫泰能源股份有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "6",
           "sellerName": "柳桥风电场",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h17:16:00-17:00",
@@ -22393,9 +22393,9 @@
           "memberName": "东光县恒昌新能源科技有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "7",
           "sellerName": "井陉经开储能（用电110kV）",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h9:08:00-09:00",
@@ -22407,9 +22407,9 @@
           "memberName": "井陉科瑞新能源科技有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "8",
           "sellerName": "井陉经开储能（用电110kV）",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h16:15:00-16:00",
@@ -22421,9 +22421,9 @@
           "memberName": "井陉科瑞新能源科技有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "9",
           "sellerName": "井陉经开储能（用电110kV）",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h9:08:00-09:00",
@@ -22435,9 +22435,9 @@
           "memberName": "井陉科瑞新能源科技有限公司"
         },
         {
+          "partyRole": "buyer",
           "serial": "10",
           "sellerName": "井陉经开储能（用电110kV）",
-          "partyRole": "buyer",
           "sheetName": "Sheet1",
           "dateRange": "2026-12-01-2026-12-10",
           "segment": "h16:15:00-16:00",
@@ -29312,6 +29312,61 @@
           "rawVolume": 50,
           "price": 320.93,
           "sourceFileName": "2026年11月25日日滚动交易(2026-11-28).xlsx"
+        }
+      ]
+    },
+    "2026年11月28日日滚动交易(2026-11-30).xlsx": {
+      "fileName": "2026年11月28日日滚动交易(2026-11-30).xlsx",
+      "tradeDate": "2026-11-28",
+      "runDate": "2026-11-30",
+      "dayOffset": 2,
+      "rows": [
+        {
+          "tradeDate": "2026-11-28",
+          "runDate": "2026-11-30",
+          "dayOffset": 2,
+          "point": 9,
+          "hour": "08:00-09:00",
+          "tradeUnit": "井陉经开储能（发电110kV）",
+          "direction": "卖出",
+          "volume": 17.923,
+          "rawVolume": 17.923,
+          "price": 420,
+          "sourceFileName": "2026年11月28日日滚动交易(2026-11-30).xlsx"
+        }
+      ]
+    },
+    "2026年11月28日日滚动交易(2026-12-01).xlsx": {
+      "fileName": "2026年11月28日日滚动交易(2026-12-01).xlsx",
+      "tradeDate": "2026-11-28",
+      "runDate": "2026-12-01",
+      "dayOffset": 3,
+      "rows": [
+        {
+          "tradeDate": "2026-11-28",
+          "runDate": "2026-12-01",
+          "dayOffset": 3,
+          "point": 11,
+          "hour": "10:00-11:00",
+          "tradeUnit": "井陉经开储能（用电110kV）",
+          "direction": "买入",
+          "volume": -16.149,
+          "rawVolume": 16.149,
+          "price": 300,
+          "sourceFileName": "2026年11月28日日滚动交易(2026-12-01).xlsx"
+        },
+        {
+          "tradeDate": "2026-11-28",
+          "runDate": "2026-12-01",
+          "dayOffset": 3,
+          "point": 12,
+          "hour": "11:00-12:00",
+          "tradeUnit": "井陉经开储能（用电110kV）",
+          "direction": "买入",
+          "volume": -18.478,
+          "rawVolume": 18.478,
+          "price": 330,
+          "sourceFileName": "2026年11月28日日滚动交易(2026-12-01).xlsx"
         }
       ]
     }
