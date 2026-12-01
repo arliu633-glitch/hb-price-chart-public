@@ -341,13 +341,14 @@ function hideTip(evt){
 <rect class="bar" x="1208.53" y="489.00" width="6" height="113.62"/>
 <rect class="bar" x="1236.19" y="489.00" width="6" height="155.48"/>
 <rect class="bar" x="1263.85" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1291.52" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1319.18" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1346.84" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1374.51" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1402.17" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1429.83" y="489.00" width="6" height="191.36"/>
-<rect class="bar" x="1457.49" y="489.00" width="6" height="191.36"/>
+<rect class="bar" x="1291.52" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1319.18" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1346.84" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1374.51" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1402.17" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1429.83" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1457.49" y="489.00" width="6" height="242.19"/>
+<rect class="bar" x="1485.16" y="489.00" width="6" height="242.19"/>
 <rect class="long-term-volume-bar" x="118.00" y="474.05" width="6" height="14.95"/>
 <rect class="long-term-volume-bar" x="136.66" y="474.05" width="6" height="14.95"/>
 <rect class="long-term-volume-bar" x="164.33" y="474.05" width="6" height="14.95"/>
@@ -440,8 +441,8 @@ function hideTip(evt){
 <polyline class="long-term" points="108.00,435.58 135.66,435.58 163.33,435.58 190.99,435.58 218.65,421.85 246.32,421.85 273.98,421.85 301.64,421.85 329.31,406.42 356.97,406.42 384.63,406.42 412.29,406.42 439.96,420.23 467.62,420.23 495.28,420.23 522.95,420.23 550.61,420.23 578.27,420.23 605.94,420.23 633.60,420.23 661.26,402.26 688.93,402.26 716.59,402.26 744.25,402.26 771.92,375.75 799.58,375.75 827.24,375.75 854.91,375.75 882.57,369.55 910.23,369.55 937.89,369.55 965.56,369.55 993.22,433.89 1020.88,433.89 1048.55,433.89 1076.21,433.89"/>
 <polyline class="long-term" points="1214.53,555.20 1242.19,555.20 1269.85,555.20 1297.52,555.20 1325.18,517.58 1352.84,517.58 1380.51,517.58 1408.17,517.58 1435.83,549.17 1463.49,549.17 1491.16,549.17 1518.82,549.17 1546.48,550.66 1574.15,550.66 1601.81,550.66 1629.47,550.66 1657.14,473.95 1684.80,473.95 1712.46,473.95 1740.13,473.95 1767.79,394.23 1795.45,394.23 1823.12,394.23 1850.78,394.23 1878.44,363.32 1906.11,363.32 1933.77,363.32 1961.43,363.32 1989.09,374.18 2016.76,374.18 2044.42,374.18 2072.08,374.18 2099.75,401.06 2127.41,401.06 2155.07,401.06 2182.74,401.06 2210.40,405.46 2238.06,405.46 2265.73,405.46 2293.39,405.46 2321.05,406.42 2348.72,406.42 2376.38,406.42 2404.04,406.42 2431.71,404.88 2459.37,404.88 2487.03,404.88 2514.69,404.88"/>
 <polyline class="long-term" points="2653.01,420.23 2680.67,420.23 2708.34,420.23 2736.00,420.23"/>
-<polyline class="forecast" points="1269.85,737.17 1297.52,737.17 1325.18,396.36 1352.84,392.25 1380.51,737.17 1408.17,737.17 1435.83,737.17 1463.49,737.17"/>
-<polyline class="actual" points="108.00,737.17 135.66,737.17 163.33,737.17 190.99,737.17 218.65,737.17 246.32,737.17 273.98,737.17 301.64,737.17 329.31,453.78 356.97,394.78 384.63,737.17 412.29,737.17 439.96,577.20 467.62,737.17 495.28,577.20 522.95,737.17 550.61,577.20 578.27,394.12 605.94,576.19 633.60,576.19 661.26,389.53 688.93,737.17 716.59,737.17 744.25,737.17 771.92,737.17 799.58,737.17 827.24,737.17 854.91,737.17 882.57,394.12 910.23,576.19 937.89,737.17 965.56,737.17 993.22,331.67 1020.88,390.62 1048.55,737.17 1076.21,737.17 1103.87,576.19 1131.54,737.17 1159.20,737.17 1186.86,737.17 1214.53,390.62 1242.19,394.12 1269.85,737.17"/>
+<polyline class="forecast" points="1297.52,388.26 1325.18,349.99 1352.84,372.73 1380.51,394.12 1408.17,577.20 1435.83,480.73 1463.49,576.19 1491.16,576.19"/>
+<polyline class="actual" points="108.00,737.17 135.66,737.17 163.33,737.17 190.99,737.17 218.65,737.17 246.32,737.17 273.98,737.17 301.64,737.17 329.31,453.78 356.97,394.78 384.63,737.17 412.29,737.17 439.96,577.20 467.62,737.17 495.28,577.20 522.95,737.17 550.61,577.20 578.27,394.12 605.94,576.19 633.60,576.19 661.26,389.53 688.93,737.17 716.59,737.17 744.25,737.17 771.92,737.17 799.58,737.17 827.24,737.17 854.91,737.17 882.57,394.12 910.23,576.19 937.89,737.17 965.56,737.17 993.22,331.67 1020.88,390.62 1048.55,737.17 1076.21,737.17 1103.87,576.19 1131.54,737.17 1159.20,737.17 1186.86,737.17 1214.53,390.62 1242.19,394.12 1269.85,737.17 1297.52,388.26"/>
 <circle cx="108.00" cy="576.19" r="3" fill="#a21caf"/>
 <circle cx="135.66" cy="576.19" r="3" fill="#a21caf"/>
 <circle cx="163.33" cy="576.19" r="3" fill="#a21caf"/>
@@ -626,13 +627,13 @@ function hideTip(evt){
 <circle cx="2680.67" cy="420.23" r="3" fill="#d97706"/>
 <circle cx="2708.34" cy="420.23" r="3" fill="#d97706"/>
 <circle cx="2736.00" cy="420.23" r="3" fill="#d97706"/>
-<circle cx="1297.52" cy="737.17" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1325.18" cy="396.36" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1352.84" cy="392.25" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1380.51" cy="737.17" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1408.17" cy="737.17" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1435.83" cy="737.17" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
-<circle cx="1463.49" cy="737.17" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1325.18" cy="349.99" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1352.84" cy="372.73" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1380.51" cy="394.12" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1408.17" cy="577.20" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1435.83" cy="480.73" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1463.49" cy="576.19" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1491.16" cy="576.19" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
 <circle cx="108.00" cy="737.17" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 <circle cx="135.66" cy="737.17" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 <circle cx="163.33" cy="737.17" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
@@ -676,6 +677,7 @@ function hideTip(evt){
 <circle cx="1214.53" cy="390.62" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 <circle cx="1242.19" cy="394.12" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 <circle cx="1269.85" cy="737.17" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1297.52" cy="388.26" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 </g>
 <line class="axis" x1="108" y1="489.00" x2="2736" y2="489.00"/>
 <line class="axis" x1="108" y1="190" x2="108" y2="788"/>
@@ -749,14 +751,14 @@ function hideTip(evt){
 <rect class="hover-zone" x="1200.69" y="190" width="27.66" height="598" data-x="1214.53" data-time="10:15" data-output="-76 MW" data-actual-price="419.29 元/MWh" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="312.06 元/MWh" data-long-term-volume="-86.75 MWh" data-curve-y="390.62" data-long-term-volume-y="618.70" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 <rect class="hover-zone" x="1228.36" y="190" width="27.66" height="598" data-x="1242.19" data-time="10:30" data-output="-104 MW" data-actual-price="417.01 元/MWh" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="312.06 元/MWh" data-long-term-volume="-86.75 MWh" data-curve-y="394.12" data-long-term-volume-y="618.70" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 <rect class="hover-zone" x="1256.02" y="190" width="27.66" height="598" data-x="1269.85" data-time="10:45" data-output="-128 MW" data-actual-price="0.00 元/MWh" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="312.06 元/MWh" data-long-term-volume="-86.75 MWh" data-curve-y="737.17" data-long-term-volume-y="618.70" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1283.68" y="190" width="27.66" height="598" data-x="1297.52" data-time="11:00" data-output="-128 MW" data-actual-price="--" data-forecast-price="0.00 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="312.06 元/MWh" data-long-term-volume="-86.75 MWh" data-curve-y="737.17" data-long-term-volume-y="618.70" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1311.35" y="190" width="27.66" height="598" data-x="1325.18" data-time="11:15" data-output="-128 MW" data-actual-price="--" data-forecast-price="415.55 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="396.36" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1339.01" y="190" width="27.66" height="598" data-x="1352.84" data-time="11:30" data-output="-128 MW" data-actual-price="--" data-forecast-price="418.23 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="392.25" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1366.67" y="190" width="27.66" height="598" data-x="1380.51" data-time="11:45" data-output="-128 MW" data-actual-price="--" data-forecast-price="0.00 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="737.17" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1394.34" y="190" width="27.66" height="598" data-x="1408.17" data-time="12:00" data-output="-128 MW" data-actual-price="--" data-forecast-price="0.00 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="737.17" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1422.00" y="190" width="27.66" height="598" data-x="1435.83" data-time="12:15" data-output="-128 MW" data-actual-price="--" data-forecast-price="0.00 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="737.17" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1449.66" y="190" width="27.66" height="598" data-x="1463.49" data-time="12:30" data-output="-128 MW" data-actual-price="--" data-forecast-price="0.00 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="737.17" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1477.33" y="190" width="27.66" height="598" data-x="1491.16" data-time="12:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="576.19" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1283.68" y="190" width="27.66" height="598" data-x="1297.52" data-time="11:00" data-output="-162 MW" data-actual-price="420.83 元/MWh" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="312.06 元/MWh" data-long-term-volume="-86.75 MWh" data-curve-y="388.26" data-long-term-volume-y="618.70" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1311.35" y="190" width="27.66" height="598" data-x="1325.18" data-time="11:15" data-output="-162 MW" data-actual-price="--" data-forecast-price="445.76 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="349.99" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1339.01" y="190" width="27.66" height="598" data-x="1352.84" data-time="11:30" data-output="-162 MW" data-actual-price="--" data-forecast-price="430.95 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="372.73" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1366.67" y="190" width="27.66" height="598" data-x="1380.51" data-time="11:45" data-output="-162 MW" data-actual-price="--" data-forecast-price="417.01 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="394.12" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1394.34" y="190" width="27.66" height="598" data-x="1408.17" data-time="12:00" data-output="-162 MW" data-actual-price="--" data-forecast-price="297.73 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="336.57 元/MWh" data-long-term-volume="-68.48 MWh" data-curve-y="577.20" data-long-term-volume-y="591.37" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1422.00" y="190" width="27.66" height="598" data-x="1435.83" data-time="12:15" data-output="-162 MW" data-actual-price="--" data-forecast-price="360.58 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="480.73" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1449.66" y="190" width="27.66" height="598" data-x="1463.49" data-time="12:30" data-output="-162 MW" data-actual-price="--" data-forecast-price="298.39 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="576.19" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1477.33" y="190" width="27.66" height="598" data-x="1491.16" data-time="12:45" data-output="-162 MW" data-actual-price="--" data-forecast-price="298.39 元/MWh" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="576.19" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 <rect class="hover-zone" x="1504.99" y="190" width="27.66" height="598" data-x="1518.82" data-time="13:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="297.73 元/MWh" data-long-term-price="315.99 元/MWh" data-long-term-volume="-50.00 MWh" data-curve-y="577.20" data-long-term-volume-y="563.75" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 <rect class="hover-zone" x="1532.65" y="190" width="27.66" height="598" data-x="1546.48" data-time="13:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.02 元/MWh" data-long-term-volume="-55.87 MWh" data-curve-y="576.19" data-long-term-volume-y="572.53" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 <rect class="hover-zone" x="1560.32" y="190" width="27.66" height="598" data-x="1574.15" data-time="13:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="298.39 元/MWh" data-long-term-price="315.02 元/MWh" data-long-term-volume="-55.87 MWh" data-curve-y="576.19" data-long-term-volume-y="572.53" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
