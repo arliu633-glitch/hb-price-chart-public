@@ -9,6 +9,7 @@
     temperature: "温度",
     realtime: "实时运行",
     clearing: "市场出清",
+    unifiedSettlement: "统一结算点现货电价",
   });
   const VISIBLE_DATASET_NAMES = Object.freeze(Object.keys(DATASET_LABELS));
   const TABLE_METADATA_HIDDEN_COLUMNS = new Set(["source_file", "uploaded_at"]);
@@ -31,6 +32,8 @@
     id: "ID",
     province_code: "省份代码",
     trading_date: "交易日期",
+    unified_day_ahead_price: "统一结算点日前电价(元/MWh)",
+    unified_realtime_price: "统一结算点实时电价(元/MWh)",
     period: "时段",
     time_slot: "时刻",
     load_forecast_mw: "负荷预测(MW)",
@@ -506,7 +509,37 @@
     };
   }
 
+  async function loadUnifiedSettlementRows(fetchRoot, tradingDate) {
+    const previous = new Date(tradingDate + "T00:00:00Z");
+    previous.setUTCDate(previous.getUTCDate() - 1);
+    const dates = [previous.toISOString().slice(0, 10), tradingDate];
+    const merged = new Map();
+    for (const day of dates) {
+      for (const url of candidateLocalUrls("review-data/" + day + ".json")) {
+        try {
+          const response = await fetchRoot.fetch(url + "?v=" + Date.now(), { cache: "no-store" });
+          if (!response.ok) continue;
+          const payload = await response.json();
+          for (const row of payload.unifiedSettlementPrices || []) {
+            if (row.trading_date !== tradingDate || !/^(0[1-9]|1[0-9]|2[0-4]):00$/.test(row.time_slot)) continue;
+            const target = merged.get(row.time_slot) || {
+              trading_date: tradingDate, time_slot: row.time_slot,
+              unified_day_ahead_price: null, unified_realtime_price: null,
+            };
+            for (const field of ["unified_day_ahead_price", "unified_realtime_price"]) {
+              if (Number.isFinite(row[field])) target[field] = row[field];
+            }
+            merged.set(row.time_slot, target);
+          }
+          break;
+        } catch { /* Optional supplemental data must not block the overview. */ }
+      }
+    }
+    return Array.from(merged.values()).sort((a, b) => a.time_slot.localeCompare(b.time_slot));
+  }
+
   const exported = {
+    loadUnifiedSettlementRows,
     buildOverviewModels,
     candidateLocalUrls,
     chartAxisLabelInterval,
@@ -1034,6 +1067,10 @@
     const payload = entry
       ? await fetchLocalPayload(entry, manifest.generatedAt)
       : createEmptyOverviewPayload(tradingDate);
+    payload.datasets = {
+      ...payload.datasets,
+      unifiedSettlement: await loadUnifiedSettlementRows(root, tradingDate),
+    };
     payloadsByDate.set(tradingDate, payload);
     return payload;
   }

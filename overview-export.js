@@ -10,8 +10,10 @@
     VISIBLE_DATASET_NAMES,
     collectDatasetTableColumns,
     datasetRows,
+    loadUnifiedSettlementRows,
   } = overviewData;
   const DEFAULT_COLUMNS = Object.freeze({
+    unifiedSettlement: ["trading_date", "time_slot", "unified_day_ahead_price", "unified_realtime_price"],
     forecast: ["id", "province_code", "trading_date", "period", "time_slot", "load_forecast_mw", "non_market_forecast_mw", "renewable_forecast_mw", "external_import_mw", "source_file", "uploaded_at"],
     coalForecast: ["trading_date", "time_slot", "period", "coal_forecast_mw", "coal_linear_mw", "coal_rf_mw", "coal_bagging_mw", "coal_catboost_mw", "coal_lightgbm_mw", "coal_xgboost_mw"],
     priceForecast: ["trading_date", "time_slot", "period", "realtime_ensemble_price", "realtime_linear_price", "realtime_rf_price", "realtime_bagging_price", "realtime_catboost_price", "realtime_lightgbm_price", "realtime_xgboost_price"],
@@ -364,9 +366,16 @@
         const failedDates = [];
         for (const date of enumerateIsoDates(startDate, endDate)) {
           const entry = manifest?.entries?.[date];
-          if (!entry) continue;
+          if (!entry && !datasetNames.includes("unifiedSettlement")) continue;
           try {
-            payloadsByDate[date] = await fetchLocalJson(exportRoot, entry);
+            const payload = entry ? await fetchLocalJson(exportRoot, entry) : { datasets: {} };
+            if (datasetNames.includes("unifiedSettlement")) {
+              payload.datasets = {
+                ...payload.datasets,
+                unifiedSettlement: await loadUnifiedSettlementRows(exportRoot, date),
+              };
+            }
+            payloadsByDate[date] = payload;
           } catch (error) {
             failedDates.push(date);
           }
