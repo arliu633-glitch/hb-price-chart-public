@@ -11,6 +11,7 @@
     collectDatasetTableColumns,
     datasetRows,
     loadUnifiedSettlementRows,
+    fetchOverviewJson,
   } = overviewData;
   const DEFAULT_COLUMNS = Object.freeze({
     unifiedSettlement: ["trading_date", "time_slot", "unified_day_ahead_price", "unified_realtime_price"],
@@ -240,20 +241,7 @@
   }
 
   async function fetchLocalJson(pageRoot, url) {
-    let lastError;
-    for (const candidate of overviewData.candidateLocalUrls(url)) {
-      try {
-        const response = await pageRoot.fetch(candidate, { cache: "no-store" });
-        if (!response.ok) {
-          lastError = new Error("本地历史数据文件读取失败");
-          continue;
-        }
-        return await response.json();
-      } catch (error) {
-        lastError = error;
-      }
-    }
-    throw lastError || new Error("本地历史数据文件读取失败");
+    return fetchOverviewJson(pageRoot, url);
   }
 
   const overviewExportControllers = new WeakMap();
@@ -351,35 +339,49 @@
       exporting = true;
       setBusy(true);
       try {
+        const datasetNames = datasetInputs.filter((input) => input.checked).map((input) => input.value);
+        const needsOverview = datasetNames.some((name) => name !== "unifiedSettlement");
         const manifestUrl = page.dataset.overviewManifest || "overview-data/index.json";
-        let manifest;
+        let manifest = {};
         try {
-          manifest = await fetchLocalJson(exportRoot, manifestUrl);
+          if (needsOverview) manifest = await fetchLocalJson(exportRoot, manifestUrl);
         } catch (error) {
           setExportStatus(elements.status, "本地历史数据索引读取失败", "error");
           return;
         }
         const startDate = elements.startDate.value;
         const endDate = elements.endDate.value;
-        const datasetNames = datasetInputs.filter((input) => input.checked).map((input) => input.value);
         const payloadsByDate = {};
         const failedDates = [];
-        for (const date of enumerateIsoDates(startDate, endDate)) {
+        const dates = enumerateIsoDates(startDate, endDate);
+        const requestCache = new Map();
+        let cursor = 0;
+        let completed = 0;
+        const readDate = async (date) => {
           const entry = manifest?.entries?.[date];
-          if (!entry && !datasetNames.includes("unifiedSettlement")) continue;
+          if (!entry && !datasetNames.includes("unifiedSettlement")) return;
           try {
             const payload = entry ? await fetchLocalJson(exportRoot, entry) : { datasets: {} };
             if (datasetNames.includes("unifiedSettlement")) {
               payload.datasets = {
                 ...payload.datasets,
-                unifiedSettlement: await loadUnifiedSettlementRows(exportRoot, date),
+                unifiedSettlement: await loadUnifiedSettlementRows(exportRoot, date, requestCache),
               };
             }
             payloadsByDate[date] = payload;
           } catch (error) {
             failedDates.push(date);
           }
-        }
+        };
+        await Promise.all(Array.from({ length: Math.min(4, dates.length) }, async () => {
+          while (cursor < dates.length) {
+            const date = dates[cursor++];
+            await readDate(date);
+            completed += 1;
+            setExportStatus(elements.status, `正在读取数据：${completed}/${dates.length}`, "");
+          }
+        }));
+        setExportStatus(elements.status, "数据读取完成，正在生成 Excel 文件", "");
         const prepared = prepareOverviewExport({
           startDate,
           endDate,

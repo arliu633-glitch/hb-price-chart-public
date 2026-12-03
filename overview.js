@@ -509,17 +509,58 @@
     };
   }
 
-  async function loadUnifiedSettlementRows(fetchRoot, tradingDate) {
+  const overviewSourcePrefixes = new WeakMap();
+
+  async function fetchOverviewJson(fetchRoot, url, timeoutMs = 15000) {
+    let lastError;
+    if (!overviewSourcePrefixes.has(fetchRoot)) overviewSourcePrefixes.set(fetchRoot, new Map());
+    const prefixes = overviewSourcePrefixes.get(fetchRoot);
+    const family = url.replace(/^public\//, "").split("/")[0];
+    const preferred = prefixes.get(family);
+    const candidates = candidateLocalUrls(url);
+    if (preferred !== undefined) candidates.sort((a, b) => (
+      Number((a.startsWith("public/") ? "public/" : "") !== preferred)
+      - Number((b.startsWith("public/") ? "public/" : "") !== preferred)
+    ));
+    for (const candidate of candidates) {
+      const controller = new AbortController();
+      let timer;
+      try {
+        const payload = await Promise.race([
+          (async () => {
+            const response = await fetchRoot.fetch(candidate, { cache: "no-store", signal: controller.signal });
+            if (!response.ok) throw new Error("数据文件读取失败");
+            return await response.json();
+          })(),
+          new Promise((_, reject) => {
+            timer = setTimeout(() => {
+              controller.abort();
+              reject(new Error("数据读取超时"));
+            }, timeoutMs);
+          }),
+        ]);
+        prefixes.set(family, candidate.startsWith("public/") ? "public/" : "");
+        return payload;
+      } catch (error) {
+        lastError = error;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    throw lastError;
+  }
+
+  async function loadUnifiedSettlementRows(fetchRoot, tradingDate, requestCache = new Map()) {
     const previous = new Date(tradingDate + "T00:00:00Z");
     previous.setUTCDate(previous.getUTCDate() - 1);
     const dates = [previous.toISOString().slice(0, 10), tradingDate];
     const merged = new Map();
     for (const day of dates) {
-      for (const url of candidateLocalUrls("review-data/" + day + ".json")) {
         try {
-          const response = await fetchRoot.fetch(url + "?v=" + Date.now(), { cache: "no-store" });
-          if (!response.ok) continue;
-          const payload = await response.json();
+          if (!requestCache.has(day)) {
+            requestCache.set(day, fetchOverviewJson(fetchRoot, "review-data/" + day + ".json").catch(() => ({})));
+          }
+          const payload = await requestCache.get(day);
           for (const row of payload.unifiedSettlementPrices || []) {
             if (row.trading_date !== tradingDate || !/^(0[1-9]|1[0-9]|2[0-4]):00$/.test(row.time_slot)) continue;
             const target = merged.get(row.time_slot) || {
@@ -531,14 +572,13 @@
             }
             merged.set(row.time_slot, target);
           }
-          break;
         } catch { /* Optional supplemental data must not block the overview. */ }
-      }
     }
     return Array.from(merged.values()).sort((a, b) => a.time_slot.localeCompare(b.time_slot));
   }
 
   const exported = {
+    fetchOverviewJson,
     loadUnifiedSettlementRows,
     buildOverviewModels,
     candidateLocalUrls,
