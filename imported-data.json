@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:54:55.755Z",
+  "updatedAt": "2026-12-04T01:45:00.697Z",
   "monthly": {
     "2026年7月月度集中竞价交易结果.xlsx": {
       "fileName": "2026年7月月度集中竞价交易结果.xlsx",
@@ -29704,6 +29704,48 @@
           "rawVolume": 50,
           "price": 372.01,
           "sourceFileName": "2026年12月2日日滚动交易(2026-12-05).xlsx"
+        }
+      ]
+    },
+    "2026年12月3日日滚动交易(2026-12-06).xlsx": {
+      "fileName": "2026年12月3日日滚动交易(2026-12-06).xlsx",
+      "tradeDate": "2026-12-03",
+      "runDate": "2026-12-06",
+      "dayOffset": 3,
+      "rows": [
+        {
+          "tradeDate": "2026-12-03",
+          "runDate": "2026-12-06",
+          "dayOffset": 3,
+          "point": 6,
+          "hour": "05:00-06:00",
+          "tradeUnit": "井陉经开储能（用电110kV）",
+          "direction": "买入",
+          "volume": -13.23,
+          "rawVolume": 13.23,
+          "price": 400,
+          "sourceFileName": "2026年12月3日日滚动交易(2026-12-06).xlsx"
+        }
+      ]
+    },
+    "2026年12月3日日滚动交易(2026-12-05).xlsx": {
+      "fileName": "2026年12月3日日滚动交易(2026-12-05).xlsx",
+      "tradeDate": "2026-12-03",
+      "runDate": "2026-12-05",
+      "dayOffset": 2,
+      "rows": [
+        {
+          "tradeDate": "2026-12-03",
+          "runDate": "2026-12-05",
+          "dayOffset": 2,
+          "point": 10,
+          "hour": "09:00-10:00",
+          "tradeUnit": "井陉经开储能（发电110kV）",
+          "direction": "卖出",
+          "volume": 50.422,
+          "rawVolume": 50.422,
+          "price": 406.52,
+          "sourceFileName": "2026年12月3日日滚动交易(2026-12-05).xlsx"
         }
       ]
     }
