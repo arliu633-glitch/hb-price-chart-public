@@ -39,6 +39,8 @@
     load_forecast_mw: "负荷预测(MW)",
     non_market_forecast_mw: "非市场化机组预测(MW)",
     renewable_forecast_mw: "新能源预测(MW)",
+    renewable_solar_forecast_mw: "光伏预测(MW)",
+    renewable_wind_forecast_mw: "风电预测(MW)",
     external_import_mw: "区外受电计划(MW)",
     actual_load_mw: "实际负荷(MW)",
     non_market_gen_mw: "非市场化机组出力(MW)",
@@ -177,10 +179,13 @@
     if (datasetName === "clearing") {
       return columns.filter((column) => !CLEARING_HIDDEN_COLUMNS.has(column));
     }
-    if (datasetName === "realtime" && columns.includes("renewable_gen_mw")) {
-      const components = ["renewable_solar_gen_mw", "renewable_wind_gen_mw"];
+    const totalColumn = datasetName === "forecast" ? "renewable_forecast_mw" : "renewable_gen_mw";
+    if (["forecast", "realtime"].includes(datasetName) && columns.includes(totalColumn)) {
+      const components = datasetName === "forecast"
+        ? ["renewable_solar_forecast_mw", "renewable_wind_forecast_mw"]
+        : ["renewable_solar_gen_mw", "renewable_wind_gen_mw"];
       const ordered = columns.filter((column) => !components.includes(column));
-      const renewableIndex = ordered.indexOf("renewable_gen_mw");
+      const renewableIndex = ordered.indexOf(totalColumn);
       ordered.splice(renewableIndex + 1, 0, ...components);
       return ordered;
     }
@@ -732,13 +737,14 @@
       return;
     }
     let head;
-    if (datasetName === "realtime" && columns.includes("renewable_gen_mw")) {
-      const componentColumns = new Set([
-        "renewable_gen_mw", "renewable_solar_gen_mw", "renewable_wind_gen_mw",
-      ]);
+    const totalColumn = datasetName === "forecast" ? "renewable_forecast_mw" : "renewable_gen_mw";
+    if (["forecast", "realtime"].includes(datasetName) && columns.includes(totalColumn)) {
+      const componentColumns = new Set(datasetName === "forecast" ? [
+        "renewable_forecast_mw", "renewable_solar_forecast_mw", "renewable_wind_forecast_mw",
+      ] : ["renewable_gen_mw", "renewable_solar_gen_mw", "renewable_wind_gen_mw"]);
       const firstRow = columns.map((column) => {
-        if (column === "renewable_gen_mw") {
-          return '<th colspan="3" title="renewable output">新能源出力(MW)</th>';
+        if (column === totalColumn) {
+          return `<th colspan="3" title="renewable ${datasetName === "forecast" ? "forecast" : "output"}">${datasetName === "forecast" ? "新能源预测" : "新能源出力"}(MW)</th>`;
         }
         if (componentColumns.has(column)) return "";
         return `<th rowspan="2" title="${escapeHtml(column)}">${escapeHtml(FIELD_LABELS[column] || column)}</th>`;
