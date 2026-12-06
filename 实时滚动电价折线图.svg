@@ -25,7 +25,7 @@ text{font-family:'Microsoft YaHei','SimHei',Arial,sans-serif;fill:#1f2937}
 .tooltip text{fill:#ffffff;font-size:15px}
 </style>
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="1400.0" y="42" text-anchor="middle" font-size="34" font-weight="700">2026-09-05 河北南网实时机组滚动发电计划</text>
+<text x="1400.0" y="42" text-anchor="middle" font-size="34" font-weight="700">2026-12-06 河北南网实时机组滚动发电计划</text>
 <script><![CDATA[
 function showTip(evt, zone){
   const svg = zone.ownerSVGElement;
@@ -299,196 +299,340 @@ function hideTip(evt){
 <line class="grid" x1="2736.00" y1="190" x2="2736.00" y2="788"/>
 <text x="2736.00" y="816" text-anchor="end" font-size="10" transform="rotate(-60 2736.00 816)">24:00</text>
 <g clip-path="url(#plot-clip)">
-<rect class="bar" x="2721.00" y="489.00" width="6" height="0.00"/>
-<rect class="long-term-volume-bar" x="118.00" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="136.66" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="164.33" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="191.99" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="219.65" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="247.32" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="274.98" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="302.64" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="330.31" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="357.97" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="385.63" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="413.29" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="440.96" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="468.62" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="496.28" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="523.95" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="551.61" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="579.27" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="606.94" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="634.60" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="662.26" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="689.93" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="717.59" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="745.25" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="772.92" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="800.58" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="828.24" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="855.91" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="883.57" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="911.23" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="938.89" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="966.56" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="994.22" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1021.88" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1049.55" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1077.21" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1104.87" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1132.54" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1160.20" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1187.86" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1215.53" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1243.19" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1270.85" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1298.52" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1326.18" y="489.00" width="6" height="32.89"/>
-<rect class="long-term-volume-bar" x="1353.84" y="489.00" width="6" height="32.89"/>
-<rect class="long-term-volume-bar" x="1381.51" y="489.00" width="6" height="32.89"/>
-<rect class="long-term-volume-bar" x="1409.17" y="489.00" width="6" height="32.89"/>
-<rect class="long-term-volume-bar" x="1436.83" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1464.49" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1492.16" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1519.82" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1547.48" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1575.15" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1602.81" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1630.47" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1768.79" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1796.45" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1824.12" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1851.78" y="489.00" width="6" height="29.90"/>
-<rect class="long-term-volume-bar" x="1879.44" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="1907.11" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="1934.77" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="1962.43" y="444.15" width="6" height="44.85"/>
-<rect class="long-term-volume-bar" x="1990.09" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2017.76" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2045.42" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2073.08" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2100.75" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2128.41" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2156.07" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2183.74" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2211.40" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2239.06" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2266.73" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2294.39" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2322.05" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2349.72" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2377.38" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2405.04" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2432.71" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2460.37" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2488.03" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2515.69" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2543.36" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2571.02" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2598.68" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2626.35" y="429.20" width="6" height="59.80"/>
-<rect class="long-term-volume-bar" x="2654.01" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="2681.67" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="2709.34" y="474.05" width="6" height="14.95"/>
-<rect class="long-term-volume-bar" x="2728.00" y="474.05" width="6" height="14.95"/>
-<polyline class="long-term" points="108.00,281.49 135.66,281.49 163.33,281.49 190.99,281.49 218.65,279.64 246.32,279.64 273.98,279.64 301.64,279.64 329.31,297.64 356.97,297.64 384.63,297.64 412.29,297.64 439.96,307.18 467.62,307.18 495.28,307.18 522.95,307.18 550.61,308.97 578.27,308.97 605.94,308.97 633.60,308.97 661.26,300.99 688.93,300.99 716.59,300.99 744.25,300.99 771.92,290.00 799.58,290.00 827.24,290.00 854.91,290.00 882.57,297.95 910.23,297.95 937.89,297.95 965.56,297.95 993.22,417.24 1020.88,417.24 1048.55,417.24 1076.21,417.24 1103.87,520.10 1131.54,520.10 1159.20,520.10 1186.86,520.10 1214.53,548.80 1242.19,548.80 1269.85,548.80 1297.52,548.80 1325.18,535.90 1352.84,535.90 1380.51,535.90 1408.17,535.90 1435.83,489.12 1463.49,489.12 1491.16,489.12 1518.82,489.12 1546.48,499.76 1574.15,499.76 1601.81,499.76 1629.47,499.76"/>
-<polyline class="long-term" points="1767.79,371.45 1795.45,371.45 1823.12,371.45 1850.78,371.45 1878.44,285.68 1906.11,285.68 1933.77,285.68 1961.43,285.68 1989.09,276.11 2016.76,276.11 2044.42,276.11 2072.08,276.11 2099.75,274.65 2127.41,274.65 2155.07,274.65 2182.74,274.65 2210.40,285.68 2238.06,285.68 2265.73,285.68 2293.39,285.68 2321.05,290.96 2348.72,290.96 2376.38,290.96 2404.04,290.96 2431.71,288.07 2459.37,288.07 2487.03,288.07 2514.69,288.07 2542.36,282.00 2570.02,282.00 2597.68,282.00 2625.35,282.00 2653.01,295.25 2680.67,295.25 2708.34,295.25 2736.00,295.25"/>
-<polyline class="forecast" points="2736.00,311.42"/>
-<polyline class="actual" points="2736.00,311.42"/>
-<circle cx="108.00" cy="281.49" r="3" fill="#d97706"/>
-<circle cx="135.66" cy="281.49" r="3" fill="#d97706"/>
-<circle cx="163.33" cy="281.49" r="3" fill="#d97706"/>
-<circle cx="190.99" cy="281.49" r="3" fill="#d97706"/>
-<circle cx="218.65" cy="279.64" r="3" fill="#d97706"/>
-<circle cx="246.32" cy="279.64" r="3" fill="#d97706"/>
-<circle cx="273.98" cy="279.64" r="3" fill="#d97706"/>
-<circle cx="301.64" cy="279.64" r="3" fill="#d97706"/>
-<circle cx="329.31" cy="297.64" r="3" fill="#d97706"/>
-<circle cx="356.97" cy="297.64" r="3" fill="#d97706"/>
-<circle cx="384.63" cy="297.64" r="3" fill="#d97706"/>
-<circle cx="412.29" cy="297.64" r="3" fill="#d97706"/>
-<circle cx="439.96" cy="307.18" r="3" fill="#d97706"/>
-<circle cx="467.62" cy="307.18" r="3" fill="#d97706"/>
-<circle cx="495.28" cy="307.18" r="3" fill="#d97706"/>
-<circle cx="522.95" cy="307.18" r="3" fill="#d97706"/>
-<circle cx="550.61" cy="308.97" r="3" fill="#d97706"/>
-<circle cx="578.27" cy="308.97" r="3" fill="#d97706"/>
-<circle cx="605.94" cy="308.97" r="3" fill="#d97706"/>
-<circle cx="633.60" cy="308.97" r="3" fill="#d97706"/>
-<circle cx="661.26" cy="300.99" r="3" fill="#d97706"/>
-<circle cx="688.93" cy="300.99" r="3" fill="#d97706"/>
-<circle cx="716.59" cy="300.99" r="3" fill="#d97706"/>
-<circle cx="744.25" cy="300.99" r="3" fill="#d97706"/>
-<circle cx="771.92" cy="290.00" r="3" fill="#d97706"/>
-<circle cx="799.58" cy="290.00" r="3" fill="#d97706"/>
-<circle cx="827.24" cy="290.00" r="3" fill="#d97706"/>
-<circle cx="854.91" cy="290.00" r="3" fill="#d97706"/>
-<circle cx="882.57" cy="297.95" r="3" fill="#d97706"/>
-<circle cx="910.23" cy="297.95" r="3" fill="#d97706"/>
-<circle cx="937.89" cy="297.95" r="3" fill="#d97706"/>
-<circle cx="965.56" cy="297.95" r="3" fill="#d97706"/>
-<circle cx="993.22" cy="417.24" r="3" fill="#d97706"/>
-<circle cx="1020.88" cy="417.24" r="3" fill="#d97706"/>
-<circle cx="1048.55" cy="417.24" r="3" fill="#d97706"/>
-<circle cx="1076.21" cy="417.24" r="3" fill="#d97706"/>
-<circle cx="1103.87" cy="520.10" r="3" fill="#d97706"/>
-<circle cx="1131.54" cy="520.10" r="3" fill="#d97706"/>
-<circle cx="1159.20" cy="520.10" r="3" fill="#d97706"/>
-<circle cx="1186.86" cy="520.10" r="3" fill="#d97706"/>
-<circle cx="1214.53" cy="548.80" r="3" fill="#d97706"/>
-<circle cx="1242.19" cy="548.80" r="3" fill="#d97706"/>
-<circle cx="1269.85" cy="548.80" r="3" fill="#d97706"/>
-<circle cx="1297.52" cy="548.80" r="3" fill="#d97706"/>
-<circle cx="1325.18" cy="535.90" r="3" fill="#d97706"/>
-<circle cx="1352.84" cy="535.90" r="3" fill="#d97706"/>
-<circle cx="1380.51" cy="535.90" r="3" fill="#d97706"/>
-<circle cx="1408.17" cy="535.90" r="3" fill="#d97706"/>
-<circle cx="1435.83" cy="489.12" r="3" fill="#d97706"/>
-<circle cx="1463.49" cy="489.12" r="3" fill="#d97706"/>
-<circle cx="1491.16" cy="489.12" r="3" fill="#d97706"/>
-<circle cx="1518.82" cy="489.12" r="3" fill="#d97706"/>
-<circle cx="1546.48" cy="499.76" r="3" fill="#d97706"/>
-<circle cx="1574.15" cy="499.76" r="3" fill="#d97706"/>
-<circle cx="1601.81" cy="499.76" r="3" fill="#d97706"/>
-<circle cx="1629.47" cy="499.76" r="3" fill="#d97706"/>
-<circle cx="1767.79" cy="371.45" r="3" fill="#d97706"/>
-<circle cx="1795.45" cy="371.45" r="3" fill="#d97706"/>
-<circle cx="1823.12" cy="371.45" r="3" fill="#d97706"/>
-<circle cx="1850.78" cy="371.45" r="3" fill="#d97706"/>
-<circle cx="1878.44" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="1906.11" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="1933.77" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="1961.43" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="1989.09" cy="276.11" r="3" fill="#d97706"/>
-<circle cx="2016.76" cy="276.11" r="3" fill="#d97706"/>
-<circle cx="2044.42" cy="276.11" r="3" fill="#d97706"/>
-<circle cx="2072.08" cy="276.11" r="3" fill="#d97706"/>
-<circle cx="2099.75" cy="274.65" r="3" fill="#d97706"/>
-<circle cx="2127.41" cy="274.65" r="3" fill="#d97706"/>
-<circle cx="2155.07" cy="274.65" r="3" fill="#d97706"/>
-<circle cx="2182.74" cy="274.65" r="3" fill="#d97706"/>
-<circle cx="2210.40" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="2238.06" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="2265.73" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="2293.39" cy="285.68" r="3" fill="#d97706"/>
-<circle cx="2321.05" cy="290.96" r="3" fill="#d97706"/>
-<circle cx="2348.72" cy="290.96" r="3" fill="#d97706"/>
-<circle cx="2376.38" cy="290.96" r="3" fill="#d97706"/>
-<circle cx="2404.04" cy="290.96" r="3" fill="#d97706"/>
-<circle cx="2431.71" cy="288.07" r="3" fill="#d97706"/>
-<circle cx="2459.37" cy="288.07" r="3" fill="#d97706"/>
-<circle cx="2487.03" cy="288.07" r="3" fill="#d97706"/>
-<circle cx="2514.69" cy="288.07" r="3" fill="#d97706"/>
-<circle cx="2542.36" cy="282.00" r="3" fill="#d97706"/>
-<circle cx="2570.02" cy="282.00" r="3" fill="#d97706"/>
-<circle cx="2597.68" cy="282.00" r="3" fill="#d97706"/>
-<circle cx="2625.35" cy="282.00" r="3" fill="#d97706"/>
-<circle cx="2653.01" cy="295.25" r="3" fill="#d97706"/>
-<circle cx="2680.67" cy="295.25" r="3" fill="#d97706"/>
-<circle cx="2708.34" cy="295.25" r="3" fill="#d97706"/>
-<circle cx="2736.00" cy="295.25" r="3" fill="#d97706"/>
-<circle cx="2736.00" cy="311.42" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<rect class="bar" x="111.00" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="129.66" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="157.33" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="184.99" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="212.65" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="240.32" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="267.98" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="295.64" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="323.31" y="460.60" width="6" height="28.40"/>
+<rect class="bar" x="350.97" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="378.63" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="406.29" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="433.96" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="461.62" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="489.28" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="516.95" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="544.61" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="572.27" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="599.94" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="627.60" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="655.26" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="682.93" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="710.59" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="738.25" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="765.92" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="793.58" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="821.24" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="848.91" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="876.57" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="904.23" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="931.89" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="959.56" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="987.22" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1014.88" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1042.55" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1070.21" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1097.87" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1125.54" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1153.20" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1180.86" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1208.53" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1236.19" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1263.85" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1291.52" y="489.00" width="6" height="0.00"/>
+<rect class="bar" x="1319.18" y="287.18" width="6" height="201.82"/>
+<rect class="bar" x="1346.84" y="287.18" width="6" height="201.82"/>
+<rect class="bar" x="1374.51" y="287.18" width="6" height="201.82"/>
+<rect class="bar" x="1402.17" y="489.00" width="6" height="0.00"/>
+<rect class="long-term-volume-bar" x="118.00" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="136.66" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="164.33" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="191.99" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="219.65" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="247.32" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="274.98" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="302.64" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="330.31" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="357.97" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="385.63" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="413.29" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="440.96" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="468.62" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="496.28" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="523.95" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="551.61" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="579.27" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="606.94" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="634.60" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="662.26" y="489.00" width="6" height="4.83"/>
+<rect class="long-term-volume-bar" x="689.93" y="489.00" width="6" height="4.83"/>
+<rect class="long-term-volume-bar" x="717.59" y="489.00" width="6" height="4.83"/>
+<rect class="long-term-volume-bar" x="745.25" y="489.00" width="6" height="4.83"/>
+<rect class="long-term-volume-bar" x="772.92" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="800.58" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="828.24" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="855.91" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="883.57" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="911.23" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="938.89" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="966.56" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="994.22" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1021.88" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1049.55" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1077.21" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1768.79" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1796.45" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1824.12" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1851.78" y="489.00" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="1879.44" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="1907.11" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="1934.77" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="1962.43" y="399.30" width="6" height="89.70"/>
+<rect class="long-term-volume-bar" x="1990.09" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="2017.76" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="2045.42" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="2073.08" y="444.15" width="6" height="44.85"/>
+<rect class="long-term-volume-bar" x="2100.75" y="474.05" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2128.41" y="474.05" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2156.07" y="474.05" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2183.74" y="474.05" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2211.40" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2239.06" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2266.73" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2294.39" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2322.05" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2349.72" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2377.38" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2405.04" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2432.71" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2460.37" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2488.03" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2515.69" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2654.01" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2681.67" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2709.34" y="489.00" width="6" height="14.95"/>
+<rect class="long-term-volume-bar" x="2728.00" y="489.00" width="6" height="14.95"/>
+<polyline class="day-ahead" points="108.00,291.46 135.66,291.46 163.33,291.46 190.99,291.46 218.65,298.01 246.32,298.01 273.98,298.01 301.64,291.46 329.31,291.46 356.97,291.46 384.63,291.46 412.29,291.46 439.96,297.64 467.62,297.64 495.28,297.64 522.95,291.46 550.61,305.00 578.27,305.00 605.94,305.00 633.60,305.00 661.26,305.00 688.93,305.14 716.59,305.14 744.25,305.00 771.92,305.14 799.58,305.14 827.24,305.14 854.91,305.00 882.57,298.01 910.23,298.01 937.89,298.01 965.56,298.01 993.22,291.46 1020.88,291.46 1048.55,291.46 1076.21,291.46 1103.87,283.59 1131.54,283.59 1159.20,283.59 1186.86,283.59 1214.53,279.70 1242.19,277.30 1269.85,276.71 1297.52,276.71 1325.18,222.12 1352.84,222.12 1380.51,222.12 1408.17,222.12 1435.83,261.76 1463.49,261.76 1491.16,269.33 1518.82,269.83 1546.48,279.70 1574.15,276.71 1601.81,279.70 1629.47,279.70 1657.14,279.70 1684.80,279.70 1712.46,279.70 1740.13,276.71 1767.79,277.30 1795.45,277.30 1823.12,277.30 1850.78,276.71 1878.44,298.01 1906.11,298.01 1933.77,298.01 1961.43,297.64 1989.09,305.14 2016.76,305.14 2044.42,305.14 2072.08,305.14 2099.75,283.59 2127.41,283.59 2155.07,283.59 2182.74,283.59 2210.40,291.46 2238.06,291.46 2265.73,291.46 2293.39,291.46 2321.05,291.46 2348.72,291.46 2376.38,291.46 2404.04,291.46 2431.71,291.46 2459.37,291.46 2487.03,291.46 2514.69,291.46 2542.36,298.82 2570.02,298.82 2597.68,298.82 2625.35,298.82 2653.01,305.14 2680.67,305.14 2708.34,305.14 2736.00,305.14"/>
+<polyline class="long-term" points="108.00,297.64 135.66,297.64 163.33,297.64 190.99,297.64 218.65,306.01 246.32,306.01 273.98,306.01 301.64,306.01 329.31,298.84 356.97,298.84 384.63,298.84 412.29,298.84 439.96,309.60 467.62,309.60 495.28,309.60 522.95,309.60 550.61,309.60 578.27,309.60 605.94,309.60 633.60,309.60 661.26,352.96 688.93,352.96 716.59,352.96 744.25,352.96 771.92,274.94 799.58,274.94 827.24,274.94 854.91,274.94 882.57,270.11 910.23,270.11 937.89,270.11 965.56,270.11 993.22,320.24 1020.88,320.24 1048.55,320.24 1076.21,320.24"/>
+<polyline class="long-term" points="1767.79,289.34 1795.45,289.34 1823.12,289.34 1850.78,289.34 1878.44,265.26 1906.11,265.26 1933.77,265.26 1961.43,265.26 1989.09,273.72 2016.76,273.72 2044.42,273.72 2072.08,273.72 2099.75,294.66 2127.41,294.66 2155.07,294.66 2182.74,294.66 2210.40,298.09 2238.06,298.09 2265.73,298.09 2293.39,298.09 2321.05,298.84 2348.72,298.84 2376.38,298.84 2404.04,298.84 2431.71,297.64 2459.37,297.64 2487.03,297.64 2514.69,297.64"/>
+<polyline class="long-term" points="2653.01,309.60 2680.67,309.60 2708.34,309.60 2736.00,309.60"/>
+<polyline class="forecast" points="1214.53,257.90 1242.19,267.51 1269.85,269.86 1297.52,267.57 1325.18,240.11 1352.84,234.05 1380.51,233.68 1408.17,236.18"/>
+<polyline class="actual" points="108.00,248.68 135.66,246.36 163.33,243.54 190.99,247.36 218.65,248.68 246.32,253.66 273.98,257.44 301.64,249.87 329.31,438.12 356.97,223.22 384.63,248.07 412.29,260.22 439.96,260.85 467.62,266.42 495.28,273.03 522.95,278.23 550.61,277.22 578.27,266.04 605.94,267.57 633.60,267.51 661.26,260.85 688.93,250.30 716.59,267.72 744.25,292.28 771.92,296.09 799.58,292.28 827.24,286.55 854.91,283.08 882.57,278.80 910.23,269.03 937.89,251.85 965.56,260.86 993.22,248.58 1020.88,253.64 1048.55,257.26 1076.21,255.66 1103.87,253.27 1131.54,248.44 1159.20,254.27 1186.86,255.12 1214.53,257.90"/>
+<circle cx="108.00" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="135.66" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="163.33" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="190.99" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="218.65" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="246.32" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="273.98" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="301.64" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="329.31" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="356.97" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="384.63" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="412.29" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="439.96" cy="297.64" r="3" fill="#a21caf"/>
+<circle cx="467.62" cy="297.64" r="3" fill="#a21caf"/>
+<circle cx="495.28" cy="297.64" r="3" fill="#a21caf"/>
+<circle cx="522.95" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="550.61" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="578.27" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="605.94" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="633.60" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="661.26" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="688.93" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="716.59" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="744.25" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="771.92" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="799.58" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="827.24" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="854.91" cy="305.00" r="3" fill="#a21caf"/>
+<circle cx="882.57" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="910.23" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="937.89" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="965.56" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="993.22" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="1020.88" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="1048.55" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="1076.21" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="1103.87" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="1131.54" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="1159.20" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="1186.86" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="1214.53" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1242.19" cy="277.30" r="3" fill="#a21caf"/>
+<circle cx="1269.85" cy="276.71" r="3" fill="#a21caf"/>
+<circle cx="1297.52" cy="276.71" r="3" fill="#a21caf"/>
+<circle cx="1325.18" cy="222.12" r="3" fill="#a21caf"/>
+<circle cx="1352.84" cy="222.12" r="3" fill="#a21caf"/>
+<circle cx="1380.51" cy="222.12" r="3" fill="#a21caf"/>
+<circle cx="1408.17" cy="222.12" r="3" fill="#a21caf"/>
+<circle cx="1435.83" cy="261.76" r="3" fill="#a21caf"/>
+<circle cx="1463.49" cy="261.76" r="3" fill="#a21caf"/>
+<circle cx="1491.16" cy="269.33" r="3" fill="#a21caf"/>
+<circle cx="1518.82" cy="269.83" r="3" fill="#a21caf"/>
+<circle cx="1546.48" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1574.15" cy="276.71" r="3" fill="#a21caf"/>
+<circle cx="1601.81" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1629.47" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1657.14" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1684.80" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1712.46" cy="279.70" r="3" fill="#a21caf"/>
+<circle cx="1740.13" cy="276.71" r="3" fill="#a21caf"/>
+<circle cx="1767.79" cy="277.30" r="3" fill="#a21caf"/>
+<circle cx="1795.45" cy="277.30" r="3" fill="#a21caf"/>
+<circle cx="1823.12" cy="277.30" r="3" fill="#a21caf"/>
+<circle cx="1850.78" cy="276.71" r="3" fill="#a21caf"/>
+<circle cx="1878.44" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="1906.11" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="1933.77" cy="298.01" r="3" fill="#a21caf"/>
+<circle cx="1961.43" cy="297.64" r="3" fill="#a21caf"/>
+<circle cx="1989.09" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2016.76" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2044.42" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2072.08" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2099.75" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="2127.41" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="2155.07" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="2182.74" cy="283.59" r="3" fill="#a21caf"/>
+<circle cx="2210.40" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2238.06" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2265.73" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2293.39" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2321.05" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2348.72" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2376.38" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2404.04" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2431.71" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2459.37" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2487.03" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2514.69" cy="291.46" r="3" fill="#a21caf"/>
+<circle cx="2542.36" cy="298.82" r="3" fill="#a21caf"/>
+<circle cx="2570.02" cy="298.82" r="3" fill="#a21caf"/>
+<circle cx="2597.68" cy="298.82" r="3" fill="#a21caf"/>
+<circle cx="2625.35" cy="298.82" r="3" fill="#a21caf"/>
+<circle cx="2653.01" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2680.67" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2708.34" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="2736.00" cy="305.14" r="3" fill="#a21caf"/>
+<circle cx="108.00" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="135.66" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="163.33" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="190.99" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="218.65" cy="306.01" r="3" fill="#d97706"/>
+<circle cx="246.32" cy="306.01" r="3" fill="#d97706"/>
+<circle cx="273.98" cy="306.01" r="3" fill="#d97706"/>
+<circle cx="301.64" cy="306.01" r="3" fill="#d97706"/>
+<circle cx="329.31" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="356.97" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="384.63" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="412.29" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="439.96" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="467.62" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="495.28" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="522.95" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="550.61" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="578.27" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="605.94" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="633.60" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="661.26" cy="352.96" r="3" fill="#d97706"/>
+<circle cx="688.93" cy="352.96" r="3" fill="#d97706"/>
+<circle cx="716.59" cy="352.96" r="3" fill="#d97706"/>
+<circle cx="744.25" cy="352.96" r="3" fill="#d97706"/>
+<circle cx="771.92" cy="274.94" r="3" fill="#d97706"/>
+<circle cx="799.58" cy="274.94" r="3" fill="#d97706"/>
+<circle cx="827.24" cy="274.94" r="3" fill="#d97706"/>
+<circle cx="854.91" cy="274.94" r="3" fill="#d97706"/>
+<circle cx="882.57" cy="270.11" r="3" fill="#d97706"/>
+<circle cx="910.23" cy="270.11" r="3" fill="#d97706"/>
+<circle cx="937.89" cy="270.11" r="3" fill="#d97706"/>
+<circle cx="965.56" cy="270.11" r="3" fill="#d97706"/>
+<circle cx="993.22" cy="320.24" r="3" fill="#d97706"/>
+<circle cx="1020.88" cy="320.24" r="3" fill="#d97706"/>
+<circle cx="1048.55" cy="320.24" r="3" fill="#d97706"/>
+<circle cx="1076.21" cy="320.24" r="3" fill="#d97706"/>
+<circle cx="1767.79" cy="289.34" r="3" fill="#d97706"/>
+<circle cx="1795.45" cy="289.34" r="3" fill="#d97706"/>
+<circle cx="1823.12" cy="289.34" r="3" fill="#d97706"/>
+<circle cx="1850.78" cy="289.34" r="3" fill="#d97706"/>
+<circle cx="1878.44" cy="265.26" r="3" fill="#d97706"/>
+<circle cx="1906.11" cy="265.26" r="3" fill="#d97706"/>
+<circle cx="1933.77" cy="265.26" r="3" fill="#d97706"/>
+<circle cx="1961.43" cy="265.26" r="3" fill="#d97706"/>
+<circle cx="1989.09" cy="273.72" r="3" fill="#d97706"/>
+<circle cx="2016.76" cy="273.72" r="3" fill="#d97706"/>
+<circle cx="2044.42" cy="273.72" r="3" fill="#d97706"/>
+<circle cx="2072.08" cy="273.72" r="3" fill="#d97706"/>
+<circle cx="2099.75" cy="294.66" r="3" fill="#d97706"/>
+<circle cx="2127.41" cy="294.66" r="3" fill="#d97706"/>
+<circle cx="2155.07" cy="294.66" r="3" fill="#d97706"/>
+<circle cx="2182.74" cy="294.66" r="3" fill="#d97706"/>
+<circle cx="2210.40" cy="298.09" r="3" fill="#d97706"/>
+<circle cx="2238.06" cy="298.09" r="3" fill="#d97706"/>
+<circle cx="2265.73" cy="298.09" r="3" fill="#d97706"/>
+<circle cx="2293.39" cy="298.09" r="3" fill="#d97706"/>
+<circle cx="2321.05" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="2348.72" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="2376.38" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="2404.04" cy="298.84" r="3" fill="#d97706"/>
+<circle cx="2431.71" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="2459.37" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="2487.03" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="2514.69" cy="297.64" r="3" fill="#d97706"/>
+<circle cx="2653.01" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="2680.67" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="2708.34" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="2736.00" cy="309.60" r="3" fill="#d97706"/>
+<circle cx="1242.19" cy="267.51" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1269.85" cy="269.86" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1297.52" cy="267.57" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1325.18" cy="240.11" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1352.84" cy="234.05" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1380.51" cy="233.68" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1408.17" cy="236.18" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="108.00" cy="248.68" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="135.66" cy="246.36" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="163.33" cy="243.54" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="190.99" cy="247.36" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="218.65" cy="248.68" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="246.32" cy="253.66" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="273.98" cy="257.44" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="301.64" cy="249.87" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="329.31" cy="438.12" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="356.97" cy="223.22" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="384.63" cy="248.07" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="412.29" cy="260.22" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="439.96" cy="260.85" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="467.62" cy="266.42" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="495.28" cy="273.03" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="522.95" cy="278.23" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="550.61" cy="277.22" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="578.27" cy="266.04" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="605.94" cy="267.57" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="633.60" cy="267.51" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="661.26" cy="260.85" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="688.93" cy="250.30" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="716.59" cy="267.72" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="744.25" cy="292.28" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="771.92" cy="296.09" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="799.58" cy="292.28" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="827.24" cy="286.55" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="854.91" cy="283.08" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="882.57" cy="278.80" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="910.23" cy="269.03" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="937.89" cy="251.85" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="965.56" cy="260.86" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="993.22" cy="248.58" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1020.88" cy="253.64" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1048.55" cy="257.26" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1076.21" cy="255.66" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1103.87" cy="253.27" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1131.54" cy="248.44" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1159.20" cy="254.27" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1186.86" cy="255.12" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1214.53" cy="257.90" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
 </g>
 <line class="axis" x1="108" y1="489.00" x2="2736" y2="489.00"/>
 <line class="axis" x1="108" y1="190" x2="108" y2="788"/>
@@ -519,100 +663,100 @@ function hideTip(evt){
 <text id="tip-long-term" x="14" y="165"></text>
 <text id="tip-long-term-volume" x="14" y="192"></text>
 </g>
-<rect class="hover-zone" x="108.00" y="190" width="13.83" height="598" data-x="108.00" data-time="0:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.50 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="281.49" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="121.83" y="190" width="27.66" height="598" data-x="135.66" data-time="0:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.50 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="281.49" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="149.49" y="190" width="27.66" height="598" data-x="163.33" data-time="0:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.50 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="281.49" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="177.16" y="190" width="27.66" height="598" data-x="190.99" data-time="1:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.50 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="281.49" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="204.82" y="190" width="27.66" height="598" data-x="218.65" data-time="1:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="425.05 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="279.64" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="232.48" y="190" width="27.66" height="598" data-x="246.32" data-time="1:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="425.05 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="279.64" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="260.15" y="190" width="27.66" height="598" data-x="273.98" data-time="1:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="425.05 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="279.64" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="287.81" y="190" width="27.66" height="598" data-x="301.64" data-time="2:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="425.05 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="279.64" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="315.47" y="190" width="27.66" height="598" data-x="329.31" data-time="2:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="410.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.64" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="343.14" y="190" width="27.66" height="598" data-x="356.97" data-time="2:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="410.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.64" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="370.80" y="190" width="27.66" height="598" data-x="384.63" data-time="2:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="410.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.64" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="398.46" y="190" width="27.66" height="598" data-x="412.29" data-time="3:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="410.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.64" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="426.13" y="190" width="27.66" height="598" data-x="439.96" data-time="3:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="402.03 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="307.18" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="453.79" y="190" width="27.66" height="598" data-x="467.62" data-time="3:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="402.03 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="307.18" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="481.45" y="190" width="27.66" height="598" data-x="495.28" data-time="3:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="402.03 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="307.18" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="509.12" y="190" width="27.66" height="598" data-x="522.95" data-time="4:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="402.03 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="307.18" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="536.78" y="190" width="27.66" height="598" data-x="550.61" data-time="4:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="400.53 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="308.97" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="564.44" y="190" width="27.66" height="598" data-x="578.27" data-time="4:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="400.53 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="308.97" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="592.11" y="190" width="27.66" height="598" data-x="605.94" data-time="4:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="400.53 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="308.97" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="619.77" y="190" width="27.66" height="598" data-x="633.60" data-time="5:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="400.53 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="308.97" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="647.43" y="190" width="27.66" height="598" data-x="661.26" data-time="5:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="407.20 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="300.99" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="675.09" y="190" width="27.66" height="598" data-x="688.93" data-time="5:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="407.20 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="300.99" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="702.76" y="190" width="27.66" height="598" data-x="716.59" data-time="5:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="407.20 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="300.99" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="730.42" y="190" width="27.66" height="598" data-x="744.25" data-time="6:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="407.20 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="300.99" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="758.08" y="190" width="27.66" height="598" data-x="771.92" data-time="6:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="416.38 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="785.75" y="190" width="27.66" height="598" data-x="799.58" data-time="6:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="416.38 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="813.41" y="190" width="27.66" height="598" data-x="827.24" data-time="6:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="416.38 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="841.07" y="190" width="27.66" height="598" data-x="854.91" data-time="7:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="416.38 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="868.74" y="190" width="27.66" height="598" data-x="882.57" data-time="7:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="409.74 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.95" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="896.40" y="190" width="27.66" height="598" data-x="910.23" data-time="7:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="409.74 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.95" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="924.06" y="190" width="27.66" height="598" data-x="937.89" data-time="7:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="409.74 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.95" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="951.73" y="190" width="27.66" height="598" data-x="965.56" data-time="8:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="409.74 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="297.95" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="979.39" y="190" width="27.66" height="598" data-x="993.22" data-time="8:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="310.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="417.24" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1007.05" y="190" width="27.66" height="598" data-x="1020.88" data-time="8:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="310.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="417.24" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1034.72" y="190" width="27.66" height="598" data-x="1048.55" data-time="8:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="310.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="417.24" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1062.38" y="190" width="27.66" height="598" data-x="1076.21" data-time="9:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="310.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="417.24" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1090.04" y="190" width="27.66" height="598" data-x="1103.87" data-time="9:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="224.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="520.10" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1117.71" y="190" width="27.66" height="598" data-x="1131.54" data-time="9:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="224.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="520.10" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1145.37" y="190" width="27.66" height="598" data-x="1159.20" data-time="9:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="224.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="520.10" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1173.03" y="190" width="27.66" height="598" data-x="1186.86" data-time="10:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="224.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="520.10" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1200.69" y="190" width="27.66" height="598" data-x="1214.53" data-time="10:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="200.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="548.80" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1228.36" y="190" width="27.66" height="598" data-x="1242.19" data-time="10:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="200.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="548.80" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1256.02" y="190" width="27.66" height="598" data-x="1269.85" data-time="10:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="200.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="548.80" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1283.68" y="190" width="27.66" height="598" data-x="1297.52" data-time="11:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="200.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="548.80" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1311.35" y="190" width="27.66" height="598" data-x="1325.18" data-time="11:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="210.78 元/MWh" data-long-term-volume="-22.00 MWh" data-curve-y="535.90" data-long-term-volume-y="521.89" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1339.01" y="190" width="27.66" height="598" data-x="1352.84" data-time="11:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="210.78 元/MWh" data-long-term-volume="-22.00 MWh" data-curve-y="535.90" data-long-term-volume-y="521.89" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1366.67" y="190" width="27.66" height="598" data-x="1380.51" data-time="11:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="210.78 元/MWh" data-long-term-volume="-22.00 MWh" data-curve-y="535.90" data-long-term-volume-y="521.89" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1394.34" y="190" width="27.66" height="598" data-x="1408.17" data-time="12:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="210.78 元/MWh" data-long-term-volume="-22.00 MWh" data-curve-y="535.90" data-long-term-volume-y="521.89" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1422.00" y="190" width="27.66" height="598" data-x="1435.83" data-time="12:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="249.90 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="489.12" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1449.66" y="190" width="27.66" height="598" data-x="1463.49" data-time="12:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="249.90 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="489.12" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1477.33" y="190" width="27.66" height="598" data-x="1491.16" data-time="12:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="249.90 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="489.12" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1504.99" y="190" width="27.66" height="598" data-x="1518.82" data-time="13:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="249.90 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="489.12" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1532.65" y="190" width="27.66" height="598" data-x="1546.48" data-time="13:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="241.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="499.76" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1560.32" y="190" width="27.66" height="598" data-x="1574.15" data-time="13:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="241.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="499.76" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1587.98" y="190" width="27.66" height="598" data-x="1601.81" data-time="13:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="241.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="499.76" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1615.64" y="190" width="27.66" height="598" data-x="1629.47" data-time="14:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="241.00 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="499.76" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1643.31" y="190" width="27.66" height="598" data-x="1657.14" data-time="14:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="--" data-long-term-volume="--" data-curve-y="" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1670.97" y="190" width="27.66" height="598" data-x="1684.80" data-time="14:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="--" data-long-term-volume="--" data-curve-y="" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1698.63" y="190" width="27.66" height="598" data-x="1712.46" data-time="14:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="--" data-long-term-volume="--" data-curve-y="" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1726.29" y="190" width="27.66" height="598" data-x="1740.13" data-time="15:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="--" data-long-term-volume="--" data-curve-y="" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1753.96" y="190" width="27.66" height="598" data-x="1767.79" data-time="15:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="348.29 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="371.45" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1781.62" y="190" width="27.66" height="598" data-x="1795.45" data-time="15:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="348.29 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="371.45" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1809.28" y="190" width="27.66" height="598" data-x="1823.12" data-time="15:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="348.29 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="371.45" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1836.95" y="190" width="27.66" height="598" data-x="1850.78" data-time="16:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="348.29 元/MWh" data-long-term-volume="-20.00 MWh" data-curve-y="371.45" data-long-term-volume-y="518.90" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1864.61" y="190" width="27.66" height="598" data-x="1878.44" data-time="16:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="285.68" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1892.27" y="190" width="27.66" height="598" data-x="1906.11" data-time="16:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="285.68" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1919.94" y="190" width="27.66" height="598" data-x="1933.77" data-time="16:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="285.68" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1947.60" y="190" width="27.66" height="598" data-x="1961.43" data-time="17:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="285.68" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="1975.26" y="190" width="27.66" height="598" data-x="1989.09" data-time="17:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="428.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="276.11" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2002.93" y="190" width="27.66" height="598" data-x="2016.76" data-time="17:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="428.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="276.11" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2030.59" y="190" width="27.66" height="598" data-x="2044.42" data-time="17:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="428.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="276.11" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2058.25" y="190" width="27.66" height="598" data-x="2072.08" data-time="18:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="428.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="276.11" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2085.92" y="190" width="27.66" height="598" data-x="2099.75" data-time="18:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="429.23 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="274.65" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2113.58" y="190" width="27.66" height="598" data-x="2127.41" data-time="18:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="429.23 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="274.65" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2141.24" y="190" width="27.66" height="598" data-x="2155.07" data-time="18:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="429.23 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="274.65" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2168.91" y="190" width="27.66" height="598" data-x="2182.74" data-time="19:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="429.23 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="274.65" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2196.57" y="190" width="27.66" height="598" data-x="2210.40" data-time="19:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="285.68" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2224.23" y="190" width="27.66" height="598" data-x="2238.06" data-time="19:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="285.68" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2251.89" y="190" width="27.66" height="598" data-x="2265.73" data-time="19:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="285.68" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2279.56" y="190" width="27.66" height="598" data-x="2293.39" data-time="20:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="420.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="285.68" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2307.22" y="190" width="27.66" height="598" data-x="2321.05" data-time="20:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="415.58 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.96" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2334.88" y="190" width="27.66" height="598" data-x="2348.72" data-time="20:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="415.58 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.96" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2362.55" y="190" width="27.66" height="598" data-x="2376.38" data-time="20:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="415.58 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.96" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2390.21" y="190" width="27.66" height="598" data-x="2404.04" data-time="21:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="415.58 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="290.96" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2417.87" y="190" width="27.66" height="598" data-x="2431.71" data-time="21:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="418.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="288.07" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2445.54" y="190" width="27.66" height="598" data-x="2459.37" data-time="21:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="418.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="288.07" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2473.20" y="190" width="27.66" height="598" data-x="2487.03" data-time="21:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="418.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="288.07" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2500.86" y="190" width="27.66" height="598" data-x="2514.69" data-time="22:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="418.00 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="288.07" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2528.53" y="190" width="27.66" height="598" data-x="2542.36" data-time="22:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.07 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="282.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2556.19" y="190" width="27.66" height="598" data-x="2570.02" data-time="22:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.07 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="282.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2583.85" y="190" width="27.66" height="598" data-x="2597.68" data-time="22:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.07 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="282.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2611.52" y="190" width="27.66" height="598" data-x="2625.35" data-time="23:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="423.07 元/MWh" data-long-term-volume="40.00 MWh" data-curve-y="282.00" data-long-term-volume-y="429.20" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2639.18" y="190" width="27.66" height="598" data-x="2653.01" data-time="23:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="412.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="295.25" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2666.84" y="190" width="27.66" height="598" data-x="2680.67" data-time="23:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="412.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="295.25" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2694.51" y="190" width="27.66" height="598" data-x="2708.34" data-time="23:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="412.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="295.25" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
-<rect class="hover-zone" x="2722.17" y="190" width="13.83" height="598" data-x="2736.00" data-time="24:00" data-output="0 MW" data-actual-price="398.48 元/MWh" data-forecast-price="--" data-day-ahead-price="--" data-long-term-price="412.00 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="311.42" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="108.00" y="190" width="13.83" height="598" data-x="108.00" data-time="0:15" data-output="0 MW" data-actual-price="450.94 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="248.68" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="121.83" y="190" width="27.66" height="598" data-x="135.66" data-time="0:30" data-output="0 MW" data-actual-price="452.88 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="246.36" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="149.49" y="190" width="27.66" height="598" data-x="163.33" data-time="0:45" data-output="0 MW" data-actual-price="455.23 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="243.54" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="177.16" y="190" width="27.66" height="598" data-x="190.99" data-time="1:00" data-output="0 MW" data-actual-price="452.04 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="247.36" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="204.82" y="190" width="27.66" height="598" data-x="218.65" data-time="1:15" data-output="0 MW" data-actual-price="450.94 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="403.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="248.68" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="232.48" y="190" width="27.66" height="598" data-x="246.32" data-time="1:30" data-output="0 MW" data-actual-price="446.77 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="403.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="253.66" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="260.15" y="190" width="27.66" height="598" data-x="273.98" data-time="1:45" data-output="0 MW" data-actual-price="443.61 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="403.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="257.44" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="287.81" y="190" width="27.66" height="598" data-x="301.64" data-time="2:00" data-output="0 MW" data-actual-price="449.94 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="403.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="249.87" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="315.47" y="190" width="27.66" height="598" data-x="329.31" data-time="2:15" data-output="19 MW" data-actual-price="292.54 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="438.12" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="343.14" y="190" width="27.66" height="598" data-x="356.97" data-time="2:30" data-output="0 MW" data-actual-price="472.22 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="223.22" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="370.80" y="190" width="27.66" height="598" data-x="384.63" data-time="2:45" data-output="0 MW" data-actual-price="451.45 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="248.07" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="398.46" y="190" width="27.66" height="598" data-x="412.29" data-time="3:00" data-output="0 MW" data-actual-price="441.29 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="260.22" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="426.13" y="190" width="27.66" height="598" data-x="439.96" data-time="3:15" data-output="0 MW" data-actual-price="440.76 元/MWh" data-forecast-price="--" data-day-ahead-price="410.00 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="260.85" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="453.79" y="190" width="27.66" height="598" data-x="467.62" data-time="3:30" data-output="0 MW" data-actual-price="436.10 元/MWh" data-forecast-price="--" data-day-ahead-price="410.00 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="266.42" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="481.45" y="190" width="27.66" height="598" data-x="495.28" data-time="3:45" data-output="0 MW" data-actual-price="430.58 元/MWh" data-forecast-price="--" data-day-ahead-price="410.00 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="273.03" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="509.12" y="190" width="27.66" height="598" data-x="522.95" data-time="4:00" data-output="0 MW" data-actual-price="426.23 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="278.23" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="536.78" y="190" width="27.66" height="598" data-x="550.61" data-time="4:15" data-output="0 MW" data-actual-price="427.07 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="277.22" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="564.44" y="190" width="27.66" height="598" data-x="578.27" data-time="4:30" data-output="0 MW" data-actual-price="436.42 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="266.04" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="592.11" y="190" width="27.66" height="598" data-x="605.94" data-time="4:45" data-output="0 MW" data-actual-price="435.14 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="267.57" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="619.77" y="190" width="27.66" height="598" data-x="633.60" data-time="5:00" data-output="0 MW" data-actual-price="435.19 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="267.51" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="647.43" y="190" width="27.66" height="598" data-x="661.26" data-time="5:15" data-output="0 MW" data-actual-price="440.76 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="363.75 元/MWh" data-long-term-volume="-3.23 MWh" data-curve-y="260.85" data-long-term-volume-y="493.83" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="675.09" y="190" width="27.66" height="598" data-x="688.93" data-time="5:30" data-output="0 MW" data-actual-price="449.58 元/MWh" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="363.75 元/MWh" data-long-term-volume="-3.23 MWh" data-curve-y="250.30" data-long-term-volume-y="493.83" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="702.76" y="190" width="27.66" height="598" data-x="716.59" data-time="5:45" data-output="0 MW" data-actual-price="435.02 元/MWh" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="363.75 元/MWh" data-long-term-volume="-3.23 MWh" data-curve-y="267.72" data-long-term-volume-y="493.83" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="730.42" y="190" width="27.66" height="598" data-x="744.25" data-time="6:00" data-output="0 MW" data-actual-price="414.48 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="363.75 元/MWh" data-long-term-volume="-3.23 MWh" data-curve-y="292.28" data-long-term-volume-y="493.83" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="758.08" y="190" width="27.66" height="598" data-x="771.92" data-time="6:15" data-output="0 MW" data-actual-price="411.30 元/MWh" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="428.98 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="296.09" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="785.75" y="190" width="27.66" height="598" data-x="799.58" data-time="6:30" data-output="0 MW" data-actual-price="414.48 元/MWh" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="428.98 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="292.28" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="813.41" y="190" width="27.66" height="598" data-x="827.24" data-time="6:45" data-output="0 MW" data-actual-price="419.27 元/MWh" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="428.98 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="286.55" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="841.07" y="190" width="27.66" height="598" data-x="854.91" data-time="7:00" data-output="0 MW" data-actual-price="422.17 元/MWh" data-forecast-price="--" data-day-ahead-price="403.85 元/MWh" data-long-term-price="428.98 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="283.08" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="868.74" y="190" width="27.66" height="598" data-x="882.57" data-time="7:15" data-output="0 MW" data-actual-price="425.75 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="433.02 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="278.80" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="896.40" y="190" width="27.66" height="598" data-x="910.23" data-time="7:30" data-output="0 MW" data-actual-price="433.92 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="433.02 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="269.03" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="924.06" y="190" width="27.66" height="598" data-x="937.89" data-time="7:45" data-output="0 MW" data-actual-price="448.29 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="433.02 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="251.85" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="951.73" y="190" width="27.66" height="598" data-x="965.56" data-time="8:00" data-output="0 MW" data-actual-price="440.75 元/MWh" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="433.02 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="260.86" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="979.39" y="190" width="27.66" height="598" data-x="993.22" data-time="8:15" data-output="0 MW" data-actual-price="451.02 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="391.10 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="248.58" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1007.05" y="190" width="27.66" height="598" data-x="1020.88" data-time="8:30" data-output="0 MW" data-actual-price="446.79 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="391.10 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="253.64" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1034.72" y="190" width="27.66" height="598" data-x="1048.55" data-time="8:45" data-output="0 MW" data-actual-price="443.76 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="391.10 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="257.26" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1062.38" y="190" width="27.66" height="598" data-x="1076.21" data-time="9:00" data-output="0 MW" data-actual-price="445.10 元/MWh" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="391.10 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="255.66" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1090.04" y="190" width="27.66" height="598" data-x="1103.87" data-time="9:15" data-output="0 MW" data-actual-price="447.10 元/MWh" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="253.27" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1117.71" y="190" width="27.66" height="598" data-x="1131.54" data-time="9:30" data-output="0 MW" data-actual-price="451.14 元/MWh" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="248.44" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1145.37" y="190" width="27.66" height="598" data-x="1159.20" data-time="9:45" data-output="0 MW" data-actual-price="446.26 元/MWh" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="254.27" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1173.03" y="190" width="27.66" height="598" data-x="1186.86" data-time="10:00" data-output="0 MW" data-actual-price="445.55 元/MWh" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="255.12" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1200.69" y="190" width="27.66" height="598" data-x="1214.53" data-time="10:15" data-output="0 MW" data-actual-price="443.23 元/MWh" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="257.90" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1228.36" y="190" width="27.66" height="598" data-x="1242.19" data-time="10:30" data-output="0 MW" data-actual-price="--" data-forecast-price="435.19 元/MWh" data-day-ahead-price="427.01 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="267.51" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1256.02" y="190" width="27.66" height="598" data-x="1269.85" data-time="10:45" data-output="0 MW" data-actual-price="--" data-forecast-price="433.23 元/MWh" data-day-ahead-price="427.50 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="269.86" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1283.68" y="190" width="27.66" height="598" data-x="1297.52" data-time="11:00" data-output="0 MW" data-actual-price="--" data-forecast-price="435.14 元/MWh" data-day-ahead-price="427.50 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="267.57" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1311.35" y="190" width="27.66" height="598" data-x="1325.18" data-time="11:15" data-output="135 MW" data-actual-price="--" data-forecast-price="458.10 元/MWh" data-day-ahead-price="473.14 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="240.11" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1339.01" y="190" width="27.66" height="598" data-x="1352.84" data-time="11:30" data-output="135 MW" data-actual-price="--" data-forecast-price="463.17 元/MWh" data-day-ahead-price="473.14 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="234.05" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1366.67" y="190" width="27.66" height="598" data-x="1380.51" data-time="11:45" data-output="135 MW" data-actual-price="--" data-forecast-price="463.48 元/MWh" data-day-ahead-price="473.14 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="233.68" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1394.34" y="190" width="27.66" height="598" data-x="1408.17" data-time="12:00" data-output="0 MW" data-actual-price="--" data-forecast-price="461.39 元/MWh" data-day-ahead-price="473.14 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="236.18" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1422.00" y="190" width="27.66" height="598" data-x="1435.83" data-time="12:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="440.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="261.76" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1449.66" y="190" width="27.66" height="598" data-x="1463.49" data-time="12:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="440.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="261.76" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1477.33" y="190" width="27.66" height="598" data-x="1491.16" data-time="12:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="433.67 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="269.33" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1504.99" y="190" width="27.66" height="598" data-x="1518.82" data-time="13:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="433.25 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="269.83" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1532.65" y="190" width="27.66" height="598" data-x="1546.48" data-time="13:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1560.32" y="190" width="27.66" height="598" data-x="1574.15" data-time="13:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.50 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="276.71" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1587.98" y="190" width="27.66" height="598" data-x="1601.81" data-time="13:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1615.64" y="190" width="27.66" height="598" data-x="1629.47" data-time="14:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1643.31" y="190" width="27.66" height="598" data-x="1657.14" data-time="14:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1670.97" y="190" width="27.66" height="598" data-x="1684.80" data-time="14:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1698.63" y="190" width="27.66" height="598" data-x="1712.46" data-time="14:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="425.00 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="279.70" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1726.29" y="190" width="27.66" height="598" data-x="1740.13" data-time="15:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.50 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="276.71" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1753.96" y="190" width="27.66" height="598" data-x="1767.79" data-time="15:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.01 元/MWh" data-long-term-price="416.94 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="277.30" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1781.62" y="190" width="27.66" height="598" data-x="1795.45" data-time="15:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.01 元/MWh" data-long-term-price="416.94 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="277.30" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1809.28" y="190" width="27.66" height="598" data-x="1823.12" data-time="15:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.01 元/MWh" data-long-term-price="416.94 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="277.30" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1836.95" y="190" width="27.66" height="598" data-x="1850.78" data-time="16:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="427.50 元/MWh" data-long-term-price="416.94 元/MWh" data-long-term-volume="-30.00 MWh" data-curve-y="276.71" data-long-term-volume-y="533.85" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1864.61" y="190" width="27.66" height="598" data-x="1878.44" data-time="16:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="437.07 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="298.01" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1892.27" y="190" width="27.66" height="598" data-x="1906.11" data-time="16:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="437.07 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="298.01" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1919.94" y="190" width="27.66" height="598" data-x="1933.77" data-time="16:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.69 元/MWh" data-long-term-price="437.07 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="298.01" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1947.60" y="190" width="27.66" height="598" data-x="1961.43" data-time="17:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="410.00 元/MWh" data-long-term-price="437.07 元/MWh" data-long-term-volume="60.00 MWh" data-curve-y="297.64" data-long-term-volume-y="399.30" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="1975.26" y="190" width="27.66" height="598" data-x="1989.09" data-time="17:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="430.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="305.14" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2002.93" y="190" width="27.66" height="598" data-x="2016.76" data-time="17:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="430.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="305.14" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2030.59" y="190" width="27.66" height="598" data-x="2044.42" data-time="17:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="430.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="305.14" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2058.25" y="190" width="27.66" height="598" data-x="2072.08" data-time="18:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="430.00 元/MWh" data-long-term-volume="30.00 MWh" data-curve-y="305.14" data-long-term-volume-y="444.15" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2085.92" y="190" width="27.66" height="598" data-x="2099.75" data-time="18:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="412.49 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="283.59" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2113.58" y="190" width="27.66" height="598" data-x="2127.41" data-time="18:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="412.49 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="283.59" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2141.24" y="190" width="27.66" height="598" data-x="2155.07" data-time="18:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="412.49 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="283.59" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2168.91" y="190" width="27.66" height="598" data-x="2182.74" data-time="19:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="421.75 元/MWh" data-long-term-price="412.49 元/MWh" data-long-term-volume="10.00 MWh" data-curve-y="283.59" data-long-term-volume-y="474.05" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2196.57" y="190" width="27.66" height="598" data-x="2210.40" data-time="19:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.62 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2224.23" y="190" width="27.66" height="598" data-x="2238.06" data-time="19:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.62 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2251.89" y="190" width="27.66" height="598" data-x="2265.73" data-time="19:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.62 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2279.56" y="190" width="27.66" height="598" data-x="2293.39" data-time="20:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.62 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2307.22" y="190" width="27.66" height="598" data-x="2321.05" data-time="20:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2334.88" y="190" width="27.66" height="598" data-x="2348.72" data-time="20:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2362.55" y="190" width="27.66" height="598" data-x="2376.38" data-time="20:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2390.21" y="190" width="27.66" height="598" data-x="2404.04" data-time="21:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="409.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2417.87" y="190" width="27.66" height="598" data-x="2431.71" data-time="21:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2445.54" y="190" width="27.66" height="598" data-x="2459.37" data-time="21:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2473.20" y="190" width="27.66" height="598" data-x="2487.03" data-time="21:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2500.86" y="190" width="27.66" height="598" data-x="2514.69" data-time="22:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="415.17 元/MWh" data-long-term-price="410.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="291.46" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2528.53" y="190" width="27.66" height="598" data-x="2542.36" data-time="22:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.01 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="298.82" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2556.19" y="190" width="27.66" height="598" data-x="2570.02" data-time="22:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.01 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="298.82" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2583.85" y="190" width="27.66" height="598" data-x="2597.68" data-time="22:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.01 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="298.82" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2611.52" y="190" width="27.66" height="598" data-x="2625.35" data-time="23:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="409.01 元/MWh" data-long-term-price="--" data-long-term-volume="--" data-curve-y="298.82" data-long-term-volume-y="" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2639.18" y="190" width="27.66" height="598" data-x="2653.01" data-time="23:15" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="305.14" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2666.84" y="190" width="27.66" height="598" data-x="2680.67" data-time="23:30" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="305.14" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2694.51" y="190" width="27.66" height="598" data-x="2708.34" data-time="23:45" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="305.14" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
+<rect class="hover-zone" x="2722.17" y="190" width="13.83" height="598" data-x="2736.00" data-time="24:00" data-output="--" data-actual-price="--" data-forecast-price="--" data-day-ahead-price="403.73 元/MWh" data-long-term-price="400.00 元/MWh" data-long-term-volume="-10.00 MWh" data-curve-y="305.14" data-long-term-volume-y="503.95" onmousemove="showTip(evt,this)" onmouseenter="showTip(evt,this)" onmouseleave="hideTip(evt)"/>
 </svg>
