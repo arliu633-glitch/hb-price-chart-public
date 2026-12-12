@@ -2,6 +2,150 @@
   "spotPriceDate": "2026-12-11",
   "unifiedSettlementPrices": [
     {
+      "trading_date": "2026-12-11",
+      "time_slot": "01:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 443.923
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "02:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 445.008
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "03:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 447.808
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "04:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 446.36
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "05:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 441.335
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "06:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 438.27
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "07:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 419.105
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "08:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 445.32
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "09:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 455.445
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "10:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 426.555
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "11:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 396.288
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "12:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 448.343
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "13:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 434.153
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "14:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 446.548
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "15:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 445.598
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "16:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 461.89
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "17:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 479.153
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "18:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 467.095
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "19:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 457.758
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "20:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 458.973
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "21:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 458.595
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "22:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 458.718
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "23:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 441.655
+    },
+    {
+      "trading_date": "2026-12-11",
+      "time_slot": "24:00",
+      "unified_day_ahead_price": null,
+      "unified_realtime_price": 443.425
+    },
+    {
       "trading_date": "2026-12-12",
       "time_slot": "01:00",
       "unified_day_ahead_price": 407.04,
@@ -146,34 +290,106 @@
       "unified_realtime_price": null
     }
   ],
-  "spotPrices": [],
-  "spotPriceComplete": false,
-  "missingSpotPricePoints": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24
+  "spotPrices": [
+    {
+      "point": 1,
+      "price": 443.923
+    },
+    {
+      "point": 2,
+      "price": 445.008
+    },
+    {
+      "point": 3,
+      "price": 447.808
+    },
+    {
+      "point": 4,
+      "price": 446.36
+    },
+    {
+      "point": 5,
+      "price": 441.335
+    },
+    {
+      "point": 6,
+      "price": 438.27
+    },
+    {
+      "point": 7,
+      "price": 419.105
+    },
+    {
+      "point": 8,
+      "price": 445.32
+    },
+    {
+      "point": 9,
+      "price": 455.445
+    },
+    {
+      "point": 10,
+      "price": 426.555
+    },
+    {
+      "point": 11,
+      "price": 396.288
+    },
+    {
+      "point": 12,
+      "price": 448.343
+    },
+    {
+      "point": 13,
+      "price": 434.153
+    },
+    {
+      "point": 14,
+      "price": 446.548
+    },
+    {
+      "point": 15,
+      "price": 445.598
+    },
+    {
+      "point": 16,
+      "price": 461.89
+    },
+    {
+      "point": 17,
+      "price": 479.153
+    },
+    {
+      "point": 18,
+      "price": 467.095
+    },
+    {
+      "point": 19,
+      "price": 457.758
+    },
+    {
+      "point": 20,
+      "price": 458.973
+    },
+    {
+      "point": 21,
+      "price": 458.595
+    },
+    {
+      "point": 22,
+      "price": 458.718
+    },
+    {
+      "point": 23,
+      "price": 441.655
+    },
+    {
+      "point": 24,
+      "price": 443.425
+    }
   ],
+  "spotPriceComplete": true,
+  "missingSpotPricePoints": [],
   "dayAheadPriceDate": "2026-12-11",
   "dayAheadPrices": [
     {
