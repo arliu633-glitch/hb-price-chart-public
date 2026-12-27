@@ -290,34 +290,106 @@
       "unified_realtime_price": null
     }
   ],
-  "spotPrices": [],
-  "spotPriceComplete": false,
-  "missingSpotPricePoints": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24
+  "spotPrices": [
+    {
+      "point": 1,
+      "price": 442.558
+    },
+    {
+      "point": 2,
+      "price": 442.428
+    },
+    {
+      "point": 3,
+      "price": 537.96
+    },
+    {
+      "point": 4,
+      "price": 440.58
+    },
+    {
+      "point": 5,
+      "price": 438.5
+    },
+    {
+      "point": 6,
+      "price": 435.378
+    },
+    {
+      "point": 7,
+      "price": 438.72
+    },
+    {
+      "point": 8,
+      "price": 460.103
+    },
+    {
+      "point": 9,
+      "price": 436.675
+    },
+    {
+      "point": 10,
+      "price": 426.113
+    },
+    {
+      "point": 11,
+      "price": 414.75
+    },
+    {
+      "point": 12,
+      "price": 427.863
+    },
+    {
+      "point": 13,
+      "price": 420.85
+    },
+    {
+      "point": 14,
+      "price": 441.525
+    },
+    {
+      "point": 15,
+      "price": 455.765
+    },
+    {
+      "point": 16,
+      "price": 453.363
+    },
+    {
+      "point": 17,
+      "price": 443.42
+    },
+    {
+      "point": 18,
+      "price": 421.9
+    },
+    {
+      "point": 19,
+      "price": 441.383
+    },
+    {
+      "point": 20,
+      "price": 445.46
+    },
+    {
+      "point": 21,
+      "price": 449.105
+    },
+    {
+      "point": 22,
+      "price": 455.013
+    },
+    {
+      "point": 23,
+      "price": 435.923
+    },
+    {
+      "point": 24,
+      "price": 424.958
+    }
   ],
+  "spotPriceComplete": true,
+  "missingSpotPricePoints": [],
   "dayAheadPriceDate": "2026-12-24",
   "dayAheadPrices": [
     {
